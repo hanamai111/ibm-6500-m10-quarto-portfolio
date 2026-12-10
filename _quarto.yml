@@ -27,6 +27,10 @@ website:
   open-graph:
     image: assets/han-mai-headshot.jpeg
   favicon: assets/favicon.svg
+  cookie-consent:
+    type: express
+    style: simple
+    policy-url: https://hanamai111.github.io/ibm-6500-m10-quarto-portfolio/website-traffic.html#analytics-and-privacy
   navbar:
     background: light
     left:
@@ -61,6 +65,7 @@ format:
     code-overflow: wrap
     link-external-newwindow: true
     lang: en
+include-in-header: assets/portfolio-analytics.html
 execute:
   echo: false
   warning: false

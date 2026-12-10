@@ -35,6 +35,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
 <link href="./assets/favicon.svg" rel="icon" type="image/svg+xml">
+<script src="site_libs/cookie-consent/cookie-consent.js"></script>
+<link href="site_libs/cookie-consent/cookie-consent.css" rel="stylesheet">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
@@ -72,6 +74,64 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+
+<script type="text/javascript" charset="UTF-8">
+document.addEventListener('DOMContentLoaded', function () {
+cookieconsent.run({
+  "notice_banner_type":"simple",
+  "consent_type":"express",
+  "palette":"light",
+  "language":"en",
+  "page_load_consent_levels":["strictly-necessary"],
+  "notice_banner_reject_button_hide":false,
+  "preferences_center_close_button_hide":false,
+  "website_name":"",
+"website_privacy_policy_url":"https://hanamai111.github.io/ibm-6500-m10-quarto-portfolio/website-traffic.html#analytics-and-privacy"
+  ,
+"language":"en"
+  });
+});
+</script> 
+  
+<script type="text/plain" cookie-consent="tracking">
+(() => {
+  const portfolioOrigin = "https://hanamai111.github.io";
+  const portfolioPath = "/ibm-6500-m10-quarto-portfolio/";
+  if (window.location.origin !== portfolioOrigin ||
+      !window.location.pathname.startsWith(portfolioPath)) return;
+
+  const measurementId = "G-JEH5B6MDC8";
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { window.dataLayer.push(arguments); }
+
+  let referrer = "";
+  if (document.referrer) {
+    const source = new URL(document.referrer);
+    referrer = source.origin === portfolioOrigin
+      ? source.origin + source.pathname
+      : source.origin;
+  }
+
+  gtag("consent", "default", {
+    analytics_storage: "granted",
+    ad_storage: "denied",
+    ad_user_data: "denied",
+    ad_personalization: "denied"
+  });
+  gtag("js", new Date());
+  gtag("config", measurementId, {
+    allow_google_signals: false,
+    allow_ad_personalization_signals: false,
+    page_location: portfolioOrigin + window.location.pathname,
+    page_referrer: referrer
+  });
+
+  const script = document.createElement("script");
+  script.async = true;
+  script.src = "https://www.googletagmanager.com/gtag/js?id=" + measurementId;
+  document.head.append(script);
+})();
+</script>
 
 
 <meta property="og:title" content="Website Traffic Analytics – Han Mai">
@@ -159,6 +219,7 @@ ul.task-list li input[type="checkbox"] {
   <ul>
   <li><a href="#observation-and-data-availability" id="toc-observation-and-data-availability" class="nav-link active" data-scroll-target="#observation-and-data-availability">Observation and data availability</a></li>
   <li><a href="#google-search-visibility" id="toc-google-search-visibility" class="nav-link" data-scroll-target="#google-search-visibility">Google Search visibility</a></li>
+  <li><a href="#analytics-and-privacy" id="toc-analytics-and-privacy" class="nav-link" data-scroll-target="#analytics-and-privacy">Analytics and privacy</a></li>
   <li><a href="#measurement-and-quality-checks" id="toc-measurement-and-quality-checks" class="nav-link" data-scroll-target="#measurement-and-quality-checks">Measurement and quality checks</a></li>
   <li><a href="#collection-and-reproducibility" id="toc-collection-and-reproducibility" class="nav-link" data-scroll-target="#collection-and-reproducibility">Collection and reproducibility</a></li>
   </ul>
@@ -193,12 +254,16 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="observation-and-data-availability" class="level2">
 <h2 class="anchored" data-anchor-id="observation-and-data-availability">Observation and data availability</h2>
-<p><strong>Audit date December 10, 2026.</strong> I found no Google Analytics or Tag Manager installation in the original published portfolio and could not identify a matching portfolio GA4 stream in the Analytics accounts available during the audit. There is no verified traffic observation period or portfolio aggregate export. Users, sessions, engagement, acquisition and interactions remain <strong>unavailable</strong>. These fields should never be filled with zeros or values from another website.</p>
+<p><strong>Collection setup December 10, 2026.</strong> The portfolio has a dedicated GA4 web stream for this GitHub Pages address. The initial audit found no prior tag or matching stream, so earlier portfolio traffic is unavailable. Reported users, sessions, engagement and acquisition will depend on visitors opting in and on GA4 processing the data. No historical metrics are presented.</p>
 <p>The portfolio is intended for prospective employers and marketing teams. Its most useful engagement indicators will be which landing pages lead people to project work, which projects prompt further exploration, and whether people use the resume link.</p>
 </section>
 <section id="google-search-visibility" class="level2">
 <h2 class="anchored" data-anchor-id="google-search-visibility">Google Search visibility</h2>
-<p>Search Console ownership for the portfolio URL prefix was verified on December 10, 2026. I submitted the <a href="sitemap.xml">sitemap</a> and requested indexing for the homepage. URL Inspection showed that Googlebot could crawl the page and that indexing was allowed. The homepage was still unindexed at the time of the check. Search Console reported an initial sitemap processing error, although the published XML loaded in Chrome. Search performance was still processing, with no available clicks or impressions to report.</p>
+<p>Search Console ownership for the portfolio URL prefix was verified on December 10, 2026. I submitted the <a href="sitemap.xml">sitemap</a> and requested indexing for the homepage. URL Inspection showed that Googlebot could crawl the page and that indexing was allowed. The homepage was still unindexed at the time of the check. The Sitemaps report showed a processing error. A live inspection of the exact sitemap URL separately reported crawling allowed and a successful fetch by Google’s inspection crawler. Search performance was still processing, with no available clicks or impressions to report.</p>
+</section>
+<section id="analytics-and-privacy" class="level2">
+<h2 class="anchored" data-anchor-id="analytics-and-privacy">Analytics and privacy</h2>
+<p>Google Analytics runs after you accept tracking in the cookie notice. It measures page views and engagement, with enhanced measurement enabled for scrolls, outbound clicks and supported file downloads. Site-search, form and video measurement are disabled. The tag sends the portfolio page path without its query string or fragment. External referrers are reduced to their origin. Advertising signals are disabled. You can change your selection using Cookie Preferences in the site footer.</p>
 </section>
 <section id="measurement-and-quality-checks" class="level2">
 <h2 class="anchored" data-anchor-id="measurement-and-quality-checks">Measurement and quality checks</h2>
@@ -248,13 +313,13 @@ ul.task-list li input[type="checkbox"] {
 <section id="collection-and-reproducibility" class="level2">
 <h2 class="anchored" data-anchor-id="collection-and-reproducibility">Collection and reproducibility</h2>
 <ol type="1">
-<li>Confirm the GA4 property and web stream for this exact GitHub Pages URL. Verify a single destination tag and preserve the existing property if one is confirmed.</li>
+<li>Use the dedicated portfolio web stream for this GitHub Pages URL. Confirm the rendered page uses a single destination tag.</li>
 <li>Validate one deliberate desktop and mobile test in Tag Assistant and GA4 Realtime or DebugView. Confirm page views, project links, Resume, outbound links and the PDF action. Record the tests separately and keep personal values out of analytics.</li>
 <li>Once data is available, capture the exact coverage dates and portfolio page filter. Export an authorized aggregate using one row per reporting scope. Do not sum segmented users to calculate the portfolio total.</li>
 <li>Supply a CSV with columns <code>start_date,end_date,users,new_users,sessions,engaged_sessions,views</code> to <a href="analysis/traffic/summarize.R">summarize.R</a>. Run <code>Rscript analysis/traffic/summarize.R authorized-aggregate.csv</code>. The script checks counts, dates and the engagement denominator. The repository stores no visitor-level data.</li>
 <li>Review after four to six weeks of valid collection. Investigate high-traffic pages with weak continuation before changing navigation. Small samples and internal testing limit comparisons.</li>
 </ol>
-<p>Until a portfolio stream and data are verified, a portfolio dashboard and performance findings remain pending. The <a href="./ecommerce-funnel.html">e-commerce funnel</a> uses a different dataset and a different reporting scope.</p>
+<p>A portfolio dashboard and performance findings depend on a sufficient observation period. Known setup tests should be identified separately from audience traffic. The <a href="./ecommerce-funnel.html">e-commerce funnel</a> uses a different dataset and a different reporting scope.</p>
 
 
 </section>
@@ -672,8 +737,8 @@ ul.task-list li input[type="checkbox"] {
 <p>Han Mai · Marketing Analytics &amp; Customer Insights</p>
 </div>   
     <div class="nav-footer-center">
-      &nbsp;
-    </div>
+
+<div class="cookie-consent-footer"><a href="#" id="open_preferences_center">Cookie Preferences</a></div></div>
     <div class="nav-footer-right">
 <p><a href="https://github.com/hanamai111/ibm-6500-m10-quarto-portfolio">GitHub source</a> · <a href="https://hanamai111.github.io/ibm-6500-m10-quarto-portfolio/listings.html">Coursework archive</a></p>
 </div>

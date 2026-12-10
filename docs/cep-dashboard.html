@@ -36,6 +36,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
 <link href="./assets/favicon.svg" rel="icon" type="image/svg+xml">
+<script src="site_libs/cookie-consent/cookie-consent.js"></script>
+<link href="site_libs/cookie-consent/cookie-consent.css" rel="stylesheet">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
@@ -85,6 +87,64 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+
+<script type="text/javascript" charset="UTF-8">
+document.addEventListener('DOMContentLoaded', function () {
+cookieconsent.run({
+  "notice_banner_type":"simple",
+  "consent_type":"express",
+  "palette":"light",
+  "language":"en",
+  "page_load_consent_levels":["strictly-necessary"],
+  "notice_banner_reject_button_hide":false,
+  "preferences_center_close_button_hide":false,
+  "website_name":"",
+"website_privacy_policy_url":"https://hanamai111.github.io/ibm-6500-m10-quarto-portfolio/website-traffic.html#analytics-and-privacy"
+  ,
+"language":"en"
+  });
+});
+</script> 
+  
+<script type="text/plain" cookie-consent="tracking">
+(() => {
+  const portfolioOrigin = "https://hanamai111.github.io";
+  const portfolioPath = "/ibm-6500-m10-quarto-portfolio/";
+  if (window.location.origin !== portfolioOrigin ||
+      !window.location.pathname.startsWith(portfolioPath)) return;
+
+  const measurementId = "G-JEH5B6MDC8";
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { window.dataLayer.push(arguments); }
+
+  let referrer = "";
+  if (document.referrer) {
+    const source = new URL(document.referrer);
+    referrer = source.origin === portfolioOrigin
+      ? source.origin + source.pathname
+      : source.origin;
+  }
+
+  gtag("consent", "default", {
+    analytics_storage: "granted",
+    ad_storage: "denied",
+    ad_user_data: "denied",
+    ad_personalization: "denied"
+  });
+  gtag("js", new Date());
+  gtag("config", measurementId, {
+    allow_google_signals: false,
+    allow_ad_personalization_signals: false,
+    page_location: portfolioOrigin + window.location.pathname,
+    page_referrer: referrer
+  });
+
+  const script = document.createElement("script");
+  script.async = true;
+  script.src = "https://www.googletagmanager.com/gtag/js?id=" + measurementId;
+  document.head.append(script);
+})();
+</script>
 
 
 <meta property="og:title" content="Orthodontic Consulting · Scope Dashboard – Han Mai">
@@ -249,7 +309,7 @@ grid-auto-rows: minmax(0, 1fr);">
 </div>
 <div class="flow bslib-grid" data-layout="flow" style="display: grid; grid-template-columns: minmax(3em, 1fr);
 grid-auto-rows: minmax(0, 1fr);">
-<div class="card html-fill-item html-fill-container bslib-card" data-title="The decision this project supports" data-fill="false" data-bslib-card-init="" data-require-bs-caller="card()">
+<div class="card html-fill-item html-fill-container bslib-card" data-fill="false" data-title="The decision this project supports" data-bslib-card-init="" data-require-bs-caller="card()">
 <div class="card-header"><div class="card-title"><span style="display: inline">
 The decision this project supports
 </span></div></div>
@@ -262,7 +322,7 @@ The decision this project supports
 <div class="flow bslib-grid" data-layout="flow" style="display: grid; grid-template-columns: minmax(3em, 55fr) minmax(3em, 45fr);
 grid-auto-rows: minmax(0, 1fr);">
 <div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-rows: minmax(3em, max-content); grid-auto-columns: minmax(0, 1fr);">
-<div class="card html-fill-item html-fill-container bslib-card" data-title="Five complementary analytics objectives" data-fill="false" data-bslib-card-init="" data-require-bs-caller="card()">
+<div class="card html-fill-item html-fill-container bslib-card" data-fill="false" data-title="Five complementary analytics objectives" data-bslib-card-init="" data-require-bs-caller="card()">
 <div class="card-header"><div class="card-title"><span style="display: inline">
 Five complementary analytics objectives
 </span></div></div>
@@ -312,7 +372,7 @@ Five complementary analytics objectives
 </div>
 <script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div>
 </div><div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-rows: minmax(3em, max-content); grid-auto-columns: minmax(0, 1fr);">
-<div class="card html-fill-item html-fill-container bslib-card" data-title="Evidence map — what each source can support" data-fill="false" data-bslib-card-init="" data-require-bs-caller="card()">
+<div class="card html-fill-item html-fill-container bslib-card" data-fill="false" data-title="Evidence map — what each source can support" data-bslib-card-init="" data-require-bs-caller="card()">
 <div class="card-header"><div class="card-title"><span style="display: inline">
 Evidence map — what each source can support
 </span></div></div>
@@ -365,7 +425,7 @@ Evidence map — what each source can support
 </div>
 <div class="flow bslib-grid" data-layout="flow" style="display: grid; grid-template-columns: minmax(3em, 1fr);
 grid-auto-rows: minmax(0, 1fr);">
-<div class="card html-fill-item html-fill-container bslib-card" data-title="Design and source notes" data-fill="false" data-bslib-card-init="" data-require-bs-caller="card()">
+<div class="card html-fill-item html-fill-container bslib-card" data-fill="false" data-title="Design and source notes" data-bslib-card-init="" data-require-bs-caller="card()">
 <div class="card-header"><div class="card-title"><span style="display: inline">
 Design and source notes
 </span></div></div>
@@ -790,8 +850,8 @@ Design and source notes
 <p>Han Mai · Marketing Analytics &amp; Customer Insights</p>
 </div>   
     <div class="nav-footer-center">
-      &nbsp;
-    </div>
+
+<div class="cookie-consent-footer"><a href="#" id="open_preferences_center">Cookie Preferences</a></div></div>
     <div class="nav-footer-right">
 <p><a href="https://github.com/hanamai111/ibm-6500-m10-quarto-portfolio">GitHub source</a> · <a href="https://hanamai111.github.io/ibm-6500-m10-quarto-portfolio/listings.html">Coursework archive</a></p>
 </div>

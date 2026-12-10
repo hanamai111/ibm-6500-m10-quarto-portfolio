@@ -1,0 +1,39 @@
+<script type="text/plain" cookie-consent="tracking">
+(() => {
+  const portfolioOrigin = "https://hanamai111.github.io";
+  const portfolioPath = "/ibm-6500-m10-quarto-portfolio/";
+  if (window.location.origin !== portfolioOrigin ||
+      !window.location.pathname.startsWith(portfolioPath)) return;
+
+  const measurementId = "G-JEH5B6MDC8";
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { window.dataLayer.push(arguments); }
+
+  let referrer = "";
+  if (document.referrer) {
+    const source = new URL(document.referrer);
+    referrer = source.origin === portfolioOrigin
+      ? source.origin + source.pathname
+      : source.origin;
+  }
+
+  gtag("consent", "default", {
+    analytics_storage: "granted",
+    ad_storage: "denied",
+    ad_user_data: "denied",
+    ad_personalization: "denied"
+  });
+  gtag("js", new Date());
+  gtag("config", measurementId, {
+    allow_google_signals: false,
+    allow_ad_personalization_signals: false,
+    page_location: portfolioOrigin + window.location.pathname,
+    page_referrer: referrer
+  });
+
+  const script = document.createElement("script");
+  script.async = true;
+  script.src = "https://www.googletagmanager.com/gtag/js?id=" + measurementId;
+  document.head.append(script);
+})();
+</script>
