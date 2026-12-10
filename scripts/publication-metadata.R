@@ -5,11 +5,12 @@ if (!file.exists(sitemap)) stop("Expected Quarto to generate the public sitemap.
 routes <- list.files("docs", "\\.html$", recursive = TRUE)
 routes <- routes[!grepl("^site_libs/|^google[[:xdigit:]]+\\.html$", routes)]
 
-for (route in routes) {
-  file <- file.path("docs", route)
+canonical_urls <- paste0(site_url, sub("^index\\.html$", "", routes))
+
+for (i in seq_along(routes)) {
+  file <- file.path("docs", routes[i])
   html <- readLines(file, warn = FALSE, encoding = "UTF-8")
-  canonical_route <- if (route == "index.html") "" else route
-  url <- paste0(site_url, canonical_route)
+  url <- canonical_urls[i]
   tags <- c(paste0('<link rel="canonical" href="', url, '">'),
             paste0('<meta property="og:url" content="', url, '">'))
   prior <- grepl('^<link rel="canonical"|^<meta property="og:url"', html)
@@ -27,4 +28,5 @@ for (route in routes) {
 xml <- readLines(sitemap, warn = FALSE)
 writeLines(sub(paste0(site_url, "index.html</loc>"), paste0(site_url, "</loc>"),
                xml, fixed = TRUE), sitemap)
+writeLines(canonical_urls, file.path("docs", "sitemap.txt"), useBytes = TRUE)
 if (!file.exists("docs/.nojekyll")) file.create("docs/.nojekyll")
