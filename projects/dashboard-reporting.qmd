@@ -1,0 +1,22 @@
+---
+title: Interactive Marketing Dashboard and Reporting
+description: A Looker Studio case study in metric reconciliation, date controls, and acquisition and engagement diagnostics.
+---
+
+**Graduate team coursework · Public GA4 sample · Looker Studio and BigQuery**
+
+## Business question and my work
+
+How can a marketing manager identify changes in acquisition and purchasing, then investigate a specific driver? I refined the dashboard layout, chart labels and percentage fields. I checked the viewer flow and reconciled headline metrics and selected filter outcomes against BigQuery. The team built the upstream data mart.
+
+| View | Decision supported | Evidence and controls |
+|---|---|---|
+| Executive overview | Spot activity or purchase changes worth investigating | Sessions, purchasing sessions, session purchase rate, date and segment filters |
+| Landing pages and countries | Examine a driver with sufficient observations | Session and purchase tables with a page-specific date control |
+| Ordered e-commerce funnel | Identify the largest observed stage loss | Full-window stage progression with a fixed reporting period |
+
+The dataset is the historical, obfuscated Google Merchandise Store sample. The dashboard funnel counted pseudonymous users and allowed stages to span sessions. My separate [ordered funnel report](../ecommerce-funnel.qmd) uses sessions throughout. This difference changes the denominator and interpretation. I used labels and filter scoping to keep them clear.
+
+The dashboard is restricted to authorized viewers. The companion report shows the actual viewer states, filter checks and SQL reconciliation.
+
+[Dashboard companion report and screenshots](https://hanamai111.github.io/ga4-6-looker-studio-dashboard-v1/) · [Validation code and source](https://github.com/hanamai111/ga4-6-looker-studio-dashboard-v1)

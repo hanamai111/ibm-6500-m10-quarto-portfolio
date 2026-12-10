@@ -6,10 +6,10 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="dcterms.date" content="2026-10-25">
-<meta name="description" content="Questionnaire design that turns research questions into planned measures.">
+<meta name="dcterms.date" content="2026-12-10">
+<meta name="description" content="An example questionnaire, construct definitions and analysis plan for prospective service decisions.">
 
-<title>Survey &amp; Customer Insights – Han Mai</title>
+<title>Survey Design and Customer Insights – Han Mai</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -35,6 +35,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
+<link href="../assets/favicon.svg" rel="icon" type="image/svg+xml">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
@@ -44,7 +45,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-39aa322f392e66df6139e4dade48867c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-4820dc7d726124018da3294651dd943d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -74,6 +75,12 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 
 
+<meta property="og:title" content="Survey Design and Customer Insights – Han Mai">
+<meta property="og:description" content="An example questionnaire, construct definitions and analysis plan for prospective service decisions.">
+<meta property="og:image" content="https://hanamai111.github.io/ibm-6500-m10-quarto-portfolio/projects/assets/han-mai-headshot.jpeg">
+<meta property="og:site_name" content="Han Mai">
+<link rel="canonical" href="https://hanamai111.github.io/ibm-6500-m10-quarto-portfolio/projects/survey.html">
+<meta property="og:url" content="https://hanamai111.github.io/ibm-6500-m10-quarto-portfolio/projects/survey.html">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -98,16 +105,35 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../cep-dashboard.html"> 
-<span class="menu-text">CEP Dashboard</span></a>
+    <a class="nav-link" href="../digital-marketing.html"> 
+<span class="menu-text">Digital Marketing</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../scss.html"> 
-<span class="menu-text">CSS / SCSS</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-marketing-analytics" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Marketing Analytics</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-marketing-analytics">    
+        <li>
+    <a class="dropdown-item" href="../marketing-analytics.html">
+ <span class="dropdown-text">Analytics Projects</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="../website-traffic.html">
+ <span class="dropdown-text">Website Traffic Analytics</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../ecommerce-funnel.html">
+ <span class="dropdown-text">E-commerce Funnel Report</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../ecommerce-slides.html">
+ <span class="dropdown-text">RevealJS Presentation</span></a>
+  </li>  
+    </ul>
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../listings.html"> 
-<span class="menu-text">Listings</span></a>
+    <a class="nav-link" href="../resume.html"> 
+<span class="menu-text">Resume</span></a>
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
@@ -127,24 +153,15 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#the-question" id="toc-the-question" class="nav-link active" data-scroll-target="#the-question">The question</a></li>
-  <li><a href="#approach" id="toc-approach" class="nav-link" data-scroll-target="#approach">Approach</a></li>
-  <li><a href="#what-this-work-demonstrates" id="toc-what-this-work-demonstrates" class="nav-link" data-scroll-target="#what-this-work-demonstrates">What this work demonstrates</a></li>
-  <li><a href="#explore" id="toc-explore" class="nav-link" data-scroll-target="#explore">Explore</a></li>
-  </ul>
-</nav>
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Survey &amp; Customer Insights</h1>
+<h1 class="title">Survey Design and Customer Insights</h1>
   <div class="quarto-categories">
     <div class="quarto-category">Qualtrics</div>
     <div class="quarto-category">Research</div>
@@ -153,7 +170,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div>
   <div class="description">
-    Questionnaire design that turns research questions into planned measures.
+    An example questionnaire, construct definitions and analysis plan for prospective service decisions.
   </div>
 </div>
 
@@ -164,7 +181,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">October 25, 2026</p>
+      <p class="date">December 10, 2026</p>
     </div>
   </div>
   
@@ -176,26 +193,49 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p><span class="eyebrow">COURSEWORK / PROJECT SUMMARY</span></p>
-<section id="the-question" class="level2">
-<h2 class="anchored" data-anchor-id="the-question">The question</h2>
-<p>How can audience perceptions be translated into clear survey questions?</p>
-</section>
-<section id="approach" class="level2">
-<h2 class="anchored" data-anchor-id="approach">Approach</h2>
-<p>Coursework and CEP preparation connect constructs, measurement choices, questionnaire wording, and survey logic. Qualtrics supports the draft questionnaire workflow.</p>
-</section>
-<section id="what-this-work-demonstrates" class="level2">
-<h2 class="anchored" data-anchor-id="what-this-work-demonstrates">What this work demonstrates</h2>
-<p>The CEP questionnaire is an unpublished draft pending review, privacy wording, stimulus decisions, and pretesting. No responses or research findings are presented. A planned study should not be described as completed evidence.</p>
-</section>
-<section id="explore" class="level2">
-<h2 class="anchored" data-anchor-id="explore">Explore</h2>
-<p><a href="../cep-dashboard.html">Explore the project’s evidence map</a>.</p>
-<p><a href="../listings.html">Back to selected work</a></p>
+<p><strong>Graduate team survey planning · Original public sample items</strong></p>
+<p>The study asks which information people need to judge whether a service provider fits their needs. Our team developed a draft questionnaire and proposed Qualtrics logic. I apply that workflow below with original educational examples. The public sample contains no respondent records.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Construct</th>
+<th>Example item</th>
+<th>Coding</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Process clarity</td>
+<td>“I understand what happens at an initial consultation.”</td>
+<td>1 strongly disagree through 5 strongly agree</td>
+</tr>
+<tr class="even">
+<td>Information confidence</td>
+<td>“I can find enough information to compare providers.”</td>
+<td>Same 1–5 agreement scale</td>
+</tr>
+<tr class="odd">
+<td>Next-step intention</td>
+<td>“How likely are you to contact a provider in the next three months?”</td>
+<td>1 very unlikely through 5 very likely</td>
+</tr>
+<tr class="even">
+<td>Information need</td>
+<td>“Which detail would help you decide whether to book?”</td>
+<td>Categorical options plus a coded other response</td>
+</tr>
+</tbody>
+</table>
+<p>Explain the study purpose and obtain consent before eligibility screening. Route ineligible respondents to exit. Keep missing, skipped by logic and prefer-not-to-answer codes distinct. Check question wording, response options and mobile flow through cognitive pretesting. For multi-item constructs, evaluate reliability alongside construct validity and factor structure before creating scores. Report descriptive distributions and cross-tabulations only for authorized data and adequate cell sizes.</p>
+<p>The sample is an instrument and analysis plan. Recruitment authorization and respondent eligibility were unresolved in the course work, so this page reports no survey findings.</p>
+<p><a href="../marketing-analytics.html">Back to Marketing Analytics</a></p>
 
 
-</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -271,7 +311,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/hanamai111\.github\.io\/ibm-6500-m10-quarto-portfolio\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -613,7 +653,7 @@ ul.task-list li input[type="checkbox"] {
       &nbsp;
     </div>
     <div class="nav-footer-right">
-<p>Built with Quarto · IBM 6500 M10</p>
+<p><a href="https://github.com/hanamai111/ibm-6500-m10-quarto-portfolio">GitHub source</a> · <a href="https://hanamai111.github.io/ibm-6500-m10-quarto-portfolio/listings.html">Coursework archive</a></p>
 </div>
   </div>
 </footer>

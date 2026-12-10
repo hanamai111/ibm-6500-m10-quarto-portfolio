@@ -1,27 +1,16 @@
 ---
-title: "SQL Learning Portfolio"
-description: "Querying structured data and explaining the logic behind an answer."
-date: 2026-10-25
-categories: ["SQL","Data"]
+title: SQL and BigQuery Analytics
+description: Reproducible GA4 event queries, typed parameters, and session-level purchase analysis.
+date: 2026-12-10
+categories: ["SQL","BigQuery"]
 ---
 
-[COURSEWORK / PROJECT SUMMARY]{.eyebrow}
+**Individual coursework · Google Merchandise Store historical public sample**
 
-## The question
+How do purchase patterns compare across devices when sessions share a consistent definition? In the SQL Pack I filtered daily export tables by constant suffix, extracted typed parameters from GA4's nested `event_params`, grouped by device and joined purchase sessions to session starts by pseudonymous user and session ID. I deduplicated purchase-side keys before joining so duplicate purchase events could not multiply session rows.
 
-How can a structured query turn a business question into a reproducible answer?
+During January 11–17, 2021, the matched purchase share was **92 of 11,041** mobile starts (**0.83%**) and **129 of 15,740** desktop starts (**0.82%**). This view uses sessions with a recorded start in the selected week. The separate [ordered funnel](../ecommerce-funnel.qmd) uses product-view eligibility over all 92 days.
 
-## Approach
+The pack includes eight queries covering daily event trends, page paths, parameters, device, acquisition, value and ordered progression. Each query was rerun and checked against its reported output.
 
-Coursework practice with selecting, filtering, grouping, and summarizing relational data. The portfolio communicates query logic alongside outputs so a reader can follow the reasoning.
-
-## What this work demonstrates
-
-SQL helps define the unit of analysis and the conditions behind a result. An aggregate answers a specific question only when its filters and grouping match that question.
-
-## Explore
-
-[View the source portfolio](https://github.com/hanamai111/ibm-6500-sql-learning-portfolio).
-
-[Back to selected work](../listings.qmd)
-
+[SQL Pack, results and query code](https://hanamai111.github.io/ga4-4-sql-pack/) · [First five BigQuery queries](https://hanamai111.github.io/ga4-3-bigquery-first-five-queries/) · [SQL learning portfolio](https://github.com/hanamai111/ibm-6500-sql-learning-portfolio)

@@ -1,0 +1,24 @@
+variable,source,type,unit,definition,valid_values,missing_rule,derivation_or_formula
+day,_TABLE_SUFFIX,string,event,Daily table date,20201101–20210131,Outside range excluded,Inclusive table-date boundary
+uid,user_pseudo_id,string,event,Obfuscated pseudonymous browser identifier,Nonblank string,Missing and blank excluded,Combined with sid as the session key
+sid,event_params.ga_session_id,integer,event,GA4 session identifier,One distinct positive integer,Missing or ambiguous excluded,Use alongside uid
+ts,event_timestamp,integer,event,Event timestamp in UTC microseconds,Non-null timestamp,Missing excluded,Strictly greater than predecessor to progress
+event_name,event_name,string,event,Funnel-stage event,view_item / add_to_cart / begin_checkout / purchase,Other events out of scope,Stage membership
+segment,device.category,string,session,Device at first qualifying product view,Reported categories or unknown,Blank mapped to unknown,First view ordered by timestamp then device label
+views,view_item,integer,session count,Eligible sessions,Nonnegative,Zero is valid,Distinct session keys with product view
+carts,add_to_cart,integer,session count,Eligible sessions with qualifying cart,Nonnegative,Zero is valid,First cart strictly after first view
+checkouts,begin_checkout,integer,session count,Eligible sessions with qualifying checkout,Nonnegative,Zero is valid,First checkout strictly after qualifying cart
+purchases,purchase,integer,session count,Eligible sessions with qualifying purchase,Nonnegative,Zero is valid,First purchase strictly after qualifying checkout
+step_rate,stage counts,decimal,proportion,Progression from preceding stage,0 to 1,Undefined for entry or zero denominator,Current-stage sessions divided by preceding-stage sessions
+cumulative_rate,stage counts,decimal,proportion,Progression from entry,0 to 1,Undefined if views equal zero,Current-stage sessions divided by product-view sessions
+dropoff_rate,stage counts,decimal,proportion,Loss from preceding stage,0 to 1,Undefined for entry or zero denominator,One minus step rate
+lost_sessions,stage counts,integer,session count,Absolute loss from preceding stage,Nonnegative,Undefined for entry,Previous count minus current count
+purchase_events,purchase,integer,event count,Raw purchase event rows,Nonnegative,Zero is valid,Count all in-window purchase rows
+purchasing_sessions,purchase,integer,session count,Sessions with any valid purchase event,Nonnegative,Zero is valid,Distinct valid uid and sid among purchases regardless of earlier steps
+unusable_purchase_txn,ecommerce.transaction_id,integer,event count,Purchase rows with unusable transaction identifiers,Nonnegative,Zero is valid,Count blank or null or known placeholder IDs
+distinct_purchase_txn,ecommerce.transaction_id,integer,ID count,Distinct usable purchase transaction IDs,Nonnegative,Zero is valid,Distinct IDs after excluding blank or null or known placeholders
+observed_days,_TABLE_SUFFIX,integer,day count,Days represented among stage events,0–92,Zero is valid,Distinct daily suffixes with stage events
+raw_stage_events,event_name,integer,event count,Raw rows for the four funnel events,Nonnegative,Zero is valid,Count rows before key validation
+excluded_events,uid / sid / ts,integer,event count,Rows excluded due to invalid keys or timestamps,Nonnegative,Zero is valid,Count raw rows failing key validation
+distinct_valid_stage_rows,uid / sid / event_name / ts / device,integer,row count,Distinct valid stage records,Nonnegative,Zero is valid,Count distinct combinations projected into valid CTE
+different_stages_at_same_time,event_name / event_timestamp,integer,session-timestamp count,Session timestamp groups with two or more distinct stage names,Nonnegative,Zero is valid,Count valid session-timestamp groups with more than one stage name

@@ -1,0 +1,59 @@
+---
+title: Marketing Analytics
+description: BigQuery analyses, GA4 measurement plans, dashboards, survey design, and statistical modeling by Han Mai.
+toc: false
+---
+
+I use analytics to understand what people do, which decisions the evidence supports, and what needs to be verified before acting.
+
+:::: {.feature-grid}
+::: {.portfolio-card}
+### [Website Traffic Analytics](website-traffic.qmd)
+Measurement for this portfolio, data availability, validation checks, and an event dictionary.
+:::
+::: {.portfolio-card}
+### [E-commerce Funnel Analysis](ecommerce-funnel.qmd)
+A same-session BigQuery analysis with R validation, results, a codebook, and a reproducibility guide.
+:::
+::: {.portfolio-card}
+### [E-commerce Funnel Presentation](ecommerce-slides.qmd)
+A RevealJS briefing for e-commerce marketing and UX teams.
+:::
+::::
+
+## Other selected work
+
+:::: {.feature-grid}
+::: {.portfolio-card}
+### [SQL and BigQuery](projects/sql.qmd)
+Typed event extraction, session joins, aggregation, and output reconciliation.
+:::
+::: {.portfolio-card}
+### [GA4 measurement and tracking QA](projects/blueprint.qmd)
+KPI mapping, event design, and validation boundaries.
+:::
+::: {.portfolio-card}
+### [Marketing analytics data engineering](projects/bigquery.qmd)
+Session and KPI marts with reusable BigQuery views.
+:::
+::: {.portfolio-card}
+### [Interactive dashboard and reporting](projects/dashboard-reporting.qmd)
+A Looker Studio prototype with reconciled KPIs and independent filters.
+:::
+::: {.portfolio-card}
+### [Paid-search evidence audit](projects/ads-evidence.qmd)
+CTR, CPC, cost per platform action, and validation of business outcomes.
+:::
+::: {.portfolio-card}
+### [Survey design and customer insights](projects/survey.qmd)
+Construct definition, questionnaire logic, coding, and an analysis plan.
+:::
+::: {.portfolio-card}
+### [Applied statistical modeling](projects/statistical-modeling.qmd)
+Measurement and structural models with fit and sensitivity checks.
+:::
+::: {.portfolio-card}
+### [Data quality and analytics readiness](projects/data-readiness.qmd)
+Source inventory, data constraints, and conditions for production reporting.
+:::
+::::

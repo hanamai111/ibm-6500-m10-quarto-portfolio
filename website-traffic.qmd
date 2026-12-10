@@ -1,0 +1,32 @@
+---
+title: Website Traffic Analytics
+description: Measurement coverage, event definitions and a reproducible traffic reporting workflow for Han Mai’s public portfolio.
+---
+
+## Observation and data availability
+
+**Audit date December 10, 2026.** I found no Google Analytics or Tag Manager installation in the original published portfolio and could not identify a matching portfolio GA4 stream in the Analytics accounts available during the audit. There is no verified traffic observation period or portfolio aggregate export. Users, sessions, engagement, acquisition and interactions remain **unavailable**. These fields should never be filled with zeros or values from another website.
+
+The portfolio is intended for prospective employers and marketing teams. Its most useful engagement indicators will be which landing pages lead people to project work, which projects prompt further exploration, and whether people use the resume link.
+
+## Measurement and quality checks
+
+| Question | Indicator | Reporting rule |
+|---|---|---|
+| How did people arrive? | Users, new users, sessions by source, medium and channel | Use session-scoped acquisition for session comparisons |
+| Where did they start? | Sessions by landing page and device | Restrict to the portfolio hostname and repository path |
+| Did they explore? | Engaged sessions, engagement rate and engagement time | Divide engaged sessions by sessions. Use the exact GA4 definition shown with engagement time |
+| Did they view selected work? | Sessions with a project click or resume action | Deduplicate at session grain if measuring session share |
+| Did a search result lead to a visit? | Search Console clicks and impressions | Use Google Search data for the verified URL prefix |
+
+[Download the event dictionary](analysis/traffic/event-dictionary.csv) for triggers, parameters and validation status.
+
+## Collection and reproducibility
+
+1. Confirm the GA4 property and web stream for this exact GitHub Pages URL. Verify a single destination tag and preserve the existing property if one is confirmed.
+2. Validate one deliberate desktop and mobile test in Tag Assistant and GA4 Realtime or DebugView. Confirm page views, project links, Resume, outbound links and the PDF action. Record the tests separately and keep personal values out of analytics.
+3. Once data is available, capture the exact coverage dates and portfolio page filter. Export an authorized aggregate using one row per reporting scope. Do not sum segmented users to calculate the portfolio total.
+4. Supply a CSV with columns `start_date,end_date,users,new_users,sessions,engaged_sessions,views` to [summarize.R](analysis/traffic/summarize.R). Run `Rscript analysis/traffic/summarize.R authorized-aggregate.csv`. The script checks counts, dates and the engagement denominator. The repository stores no visitor-level data.
+5. Review after four to six weeks of valid collection. Investigate high-traffic pages with weak continuation before changing navigation. Small samples and internal testing limit comparisons.
+
+Until a portfolio stream and data are verified, a portfolio dashboard and performance findings remain pending. The [e-commerce funnel](ecommerce-funnel.qmd) uses a different dataset and a different reporting scope.

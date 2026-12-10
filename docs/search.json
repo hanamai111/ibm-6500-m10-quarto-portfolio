@@ -1,108 +1,276 @@
 [
   {
-    "objectID": "projects/survey.html",
-    "href": "projects/survey.html",
-    "title": "Survey & Customer Insights",
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Han Mai",
     "section": "",
-    "text": "COURSEWORK / PROJECT SUMMARY"
+    "text": "Download PDF resume · GitHub"
   },
   {
-    "objectID": "projects/survey.html#the-question",
-    "href": "projects/survey.html#the-question",
-    "title": "Survey & Customer Insights",
-    "section": "The question",
-    "text": "The question\nHow can audience perceptions be translated into clear survey questions?"
+    "objectID": "resume.html#education",
+    "href": "resume.html#education",
+    "title": "Han Mai",
+    "section": "Education",
+    "text": "Education\n\nCal Poly Pomona · MS, Digital Marketing & Analytics, in progress.\nRMIT University Vietnam · Bachelor of Tourism & Hospitality Management, 2024."
   },
   {
-    "objectID": "projects/survey.html#approach",
-    "href": "projects/survey.html#approach",
-    "title": "Survey & Customer Insights",
-    "section": "Approach",
-    "text": "Approach\nCoursework and CEP preparation connect constructs, measurement choices, questionnaire wording, and survey logic. Qualtrics supports the draft questionnaire workflow."
+    "objectID": "resume.html#selected-experience",
+    "href": "resume.html#selected-experience",
+    "title": "Han Mai",
+    "section": "Selected experience",
+    "text": "Selected experience\n\nMSDM Brand Community Engagement Specialist / Ambassador, Cal Poly Pomona · Jan–Jun 2026. Supported graduate-program event promotion, audience communications, and email and social campaigns.\nDigital Marketing & Analytics Micro-Intern, Trauma Resource Institute · Oct–Dec 2025. Analyzed email engagement and reviewed web and donation-funnel activity to inform fundraising recommendations.\nMarketing Coordinator, Sofitel Saigon Plaza · Apr–Sep 2024. Planned campaign content, coordinated event assets, and researched competitors.\nGraduate client consulting, Cal Poly Pomona, Group 6 · Fall 2026. Led the paid-search analytics objective, audited measurement limitations, and proposed an inquiry-validation workflow."
   },
   {
-    "objectID": "projects/survey.html#what-this-work-demonstrates",
-    "href": "projects/survey.html#what-this-work-demonstrates",
-    "title": "Survey & Customer Insights",
-    "section": "What this work demonstrates",
-    "text": "What this work demonstrates\nThe CEP questionnaire is an unpublished draft pending review, privacy wording, stimulus decisions, and pretesting. No responses or research findings are presented. A planned study should not be described as completed evidence."
+    "objectID": "resume.html#selected-projects",
+    "href": "resume.html#selected-projects",
+    "title": "Han Mai",
+    "section": "Selected projects",
+    "text": "Selected projects\n\nE-commerce Funnel Analysis. Used BigQuery and R to quantify four strict, ordered stages across 77,020 eligible sessions in a public GA4 sample.\nGA4 Reporting Prototype. Refined a Looker Studio dashboard and reconciled headline measures with BigQuery sample outputs.\nApplied Statistical Modeling. Assessed measurement and structural model fit in R and compared sensitivity specifications."
   },
   {
-    "objectID": "projects/survey.html#explore",
-    "href": "projects/survey.html#explore",
-    "title": "Survey & Customer Insights",
-    "section": "Explore",
-    "text": "Explore\nExplore the project’s evidence map.\nBack to selected work"
+    "objectID": "resume.html#skills",
+    "href": "resume.html#skills",
+    "title": "Han Mai",
+    "section": "Skills",
+    "text": "Skills\nAnalytics: GA4, SQL, BigQuery, R, Quarto, Looker Studio, Excel.\nMarketing and research: Google Ads measurement, campaign reporting, customer insights, Qualtrics, survey design, audience messaging and event promotion."
+  },
+  {
+    "objectID": "ecommerce-funnel.html",
+    "href": "ecommerce-funnel.html",
+    "title": "From Product Views to Purchases",
+    "section": "",
+    "text": "Of 77,020 sessions with a product view, 2,778 completed the four steps in order (3.61%). The largest observed loss occurred before the first cart addition. 62,640 product-view sessions failed to record a qualifying cart addition (81.33%). Before increasing acquisition spend, investigate product-page friction and audit the sequence of the tracking events.\nOpen the presentation Download the codebook"
+  },
+  {
+    "objectID": "ecommerce-funnel.html#executive-summary",
+    "href": "ecommerce-funnel.html#executive-summary",
+    "title": "From Product Views to Purchases",
+    "section": "",
+    "text": "Of 77,020 sessions with a product view, 2,778 completed the four steps in order (3.61%). The largest observed loss occurred before the first cart addition. 62,640 product-view sessions failed to record a qualifying cart addition (81.33%). Before increasing acquisition spend, investigate product-page friction and audit the sequence of the tracking events.\nOpen the presentation Download the codebook"
+  },
+  {
+    "objectID": "ecommerce-funnel.html#business-question-and-audience",
+    "href": "ecommerce-funnel.html#business-question-and-audience",
+    "title": "From Product Views to Purchases",
+    "section": "Business question and audience",
+    "text": "Business question and audience\nThis individual analysis is for an e-commerce marketing manager or UX team deciding where to investigate the buying journey. It asks which steps lose the most eligible sessions, how outcomes differ by device, and what a follow-up test should measure."
+  },
+  {
+    "objectID": "ecommerce-funnel.html#data-and-methodology",
+    "href": "ecommerce-funnel.html#data-and-methodology",
+    "title": "From Product Views to Purchases",
+    "section": "Data and methodology",
+    "text": "Data and methodology\nThe Google Merchandise Store public sample contains historical, obfuscated GA4 events. I queried all 92 daily suffixes from November 1, 2020 through January 31, 2021, inclusive, within the source’s export-day boundaries. This is a historical teaching dataset.\nThe session key pairs user_pseudo_id with the one distinct positive integer ga_session_id. Each valid session with a view_item qualifies once. The query chooses the earliest product view, then the earliest cart, checkout and purchase whose timestamps are each strictly greater than the preceding stage. Sessions can span export days within the window. Stages can concern different products. Equal timestamps do not establish sequence. The device label comes from the first product view, with alphabetical ordering resolving tied device labels and blank categories grouped as unknown."
+  },
+  {
+    "objectID": "ecommerce-funnel.html#ordered-progression",
+    "href": "ecommerce-funnel.html#ordered-progression",
+    "title": "From Product Views to Purchases",
+    "section": "Ordered progression",
+    "text": "Ordered progression\n\n\n\nHorizontal bar chart showing 77,020 product-view sessions, 14,380 cart sessions, 5,187 checkout sessions, and 2,778 purchase sessions.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nStage\nSessions\nFrom prior stage\nFrom product view\nSessions lost\nDrop-off\n\n\n\n\nProduct view\n77,020\n—\n100.00%\n—\n—\n\n\nCart\n14,380\n18.67%\n18.67%\n62,640\n81.33%\n\n\nCheckout\n5,187\n36.07%\n6.73%\n9,193\n63.93%\n\n\nPurchase\n2,778\n53.56%\n3.61%\n2,409\n46.44%\n\n\n\n\nThe step rate uses sessions reaching the immediately preceding stage as its denominator. The cumulative rate always uses the 77,020 eligible product-view sessions."
+  },
+  {
+    "objectID": "ecommerce-funnel.html#device-comparison",
+    "href": "ecommerce-funnel.html#device-comparison",
+    "title": "From Product Views to Purchases",
+    "section": "Device comparison",
+    "text": "Device comparison\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nDevice\nProduct view\nCart\nCheckout\nPurchase\nView → cart\nCart → checkout\nCheckout → purchase\nPurchase / view\n\n\n\n\nDesktop\n44,819\n8,303\n2,975\n1,567\n18.53%\n35.83%\n52.67%\n3.50%\n\n\nMobile\n30,501\n5,773\n2,101\n1,150\n18.93%\n36.39%\n54.74%\n3.77%\n\n\nTablet\n1,700\n304\n111\n61\n17.88%\n36.51%\n54.95%\n3.59%\n\n\n\n\nMobile completion exceeded desktop by about 0.27 percentage points. Segment mix and repeat visitors can explain descriptive differences. The tablet sample is much smaller. All three devices show their largest observed drop between the product view and cart stages."
+  },
+  {
+    "objectID": "ecommerce-funnel.html#validation-and-limits",
+    "href": "ecommerce-funnel.html#validation-and-limits",
+    "title": "From Product Views to Purchases",
+    "section": "Validation and limits",
+    "text": "Validation and limits\nThe four stage events yielded 489,060 source rows. Key checks excluded zero rows, and the distinct valid projection retained 489,060 rows. The data include 25,101 session-timestamp groups with more than one stage name, so timestamp ties can affect progression. Across all sessions, the data contain 5,692 purchase events and 4,848 sessions with a valid purchase event. 906 purchase rows had an unusable transaction ID. The remaining rows covered 4,451 distinct usable transaction IDs. The ordered metric counts 2,778 sessions. These quantities answer different questions.\nA second BigQuery query reproduced all four headline counts by matching the latest permissible events in reverse order. The R checks confirm monotone stage counts, exact reconciliation of device subtotals, and valid relative magnitudes for purchases. The observation window can truncate sessions at either boundary. Obfuscation, event completeness and cross-device identity limit interpretation. The results do not establish causes of abandonment or current store performance."
+  },
+  {
+    "objectID": "ecommerce-funnel.html#what-to-investigate-next",
+    "href": "ecommerce-funnel.html#what-to-investigate-next",
+    "title": "From Product Views to Purchases",
+    "section": "What to investigate next",
+    "text": "What to investigate next\n\nValidate instrumentation first. Recreate product view, add-to-cart, checkout and purchase journeys across devices. Confirm timestamp sequencing, product IDs and transaction IDs. Compare the strict result with a documented sensitivity check that can use reliable event ordering metadata where available.\nInspect the highest-volume loss. Review product pages for variant selection, stock messaging, delivery information and visibility of the cart button. Observe users attempting those tasks before selecting a design change.\nTest one change. Randomize a clearer product-page purchase action at visitor level. Use ordered cart progression as the primary response and purchase completion, errors and page speed as guardrails. Set a minimum detectable effect and observation period in advance."
+  },
+  {
+    "objectID": "ecommerce-funnel.html#reproduce",
+    "href": "ecommerce-funnel.html#reproduce",
+    "title": "From Product Views to Purchases",
+    "section": "Reproduce",
+    "text": "Reproduce\n\nRun ordered-funnel.sql as GoogleSQL in the US location with a project that can query the public dataset. BigQuery Sandbox estimated a scan of about 1 GB for the executed query.\nSave the aggregate output as analysis/ecommerce/results.csv. Compare with the checked-in result, transcribed from the BigQuery result on December 10, 2026. For field definitions and denominators, use the codebook.\nRun Rscript analysis/ecommerce/reproduce.R from the repository root. The R script validates totals and regenerates the chart. Render with quarto render."
+  },
+  {
+    "objectID": "marketing-analytics.html",
+    "href": "marketing-analytics.html",
+    "title": "Marketing Analytics",
+    "section": "",
+    "text": "I use analytics to understand what people do, which decisions the evidence supports, and what needs to be verified before acting."
+  },
+  {
+    "objectID": "marketing-analytics.html#other-selected-work",
+    "href": "marketing-analytics.html#other-selected-work",
+    "title": "Marketing Analytics",
+    "section": "Other selected work",
+    "text": "Other selected work\n\n\nSQL and BigQuery\nTyped event extraction, session joins, aggregation, and output reconciliation.\n\n\nGA4 measurement and tracking QA\nKPI mapping, event design, and validation boundaries.\n\n\nMarketing analytics data engineering\nSession and KPI marts with reusable BigQuery views.\n\n\nInteractive dashboard and reporting\nA Looker Studio prototype with reconciled KPIs and independent filters.\n\n\nPaid-search evidence audit\nCTR, CPC, cost per platform action, and validation of business outcomes.\n\n\nSurvey design and customer insights\nConstruct definition, questionnaire logic, coding, and an analysis plan.\n\n\nApplied statistical modeling\nMeasurement and structural models with fit and sensitivity checks.\n\n\nData quality and analytics readiness\nSource inventory, data constraints, and conditions for production reporting."
+  },
+  {
+    "objectID": "projects/digital/search-visibility.html",
+    "href": "projects/digital/search-visibility.html",
+    "title": "Search Visibility and Landing-Page Experience",
+    "section": "",
+    "text": "Independent desk review · December 10, 2026"
+  },
+  {
+    "objectID": "projects/digital/search-visibility.html#question",
+    "href": "projects/digital/search-visibility.html#question",
+    "title": "Search Visibility and Landing-Page Experience",
+    "section": "Question",
+    "text": "Question\nCan a prospective patient move from a treatment-specific local search to a clear consultation step? I inspected public practice pages and their navigation and compared how their copy connects visitor intent to an action. This review extends my graduate work and uses my own page observations.\n\n\n\n\nPublic source\nWhat I observed\nDesign implication\n\n\n\n\nHambleton Orthodontics\nThe main heading states the treatment and Pasadena location. The opening explains removable trays and places a consultation link close to the treatment description.\nMatch service and city in the heading and put a next step near the initial answer.\n\n\nWu Orthodontics\nThe page exposes a menu toggle and repeated consultation links. It introduces the initial visit and offers both a phone and site route.\nCheck that a narrow-screen visitor can reach the same action without depending on a menu or the footer.\n\n\n\n\nThe review documents page content and exposed controls. It does not measure search rankings, timed mobile task success, traffic or response rates."
+  },
+  {
+    "objectID": "projects/digital/search-visibility.html#keyword-to-page-map",
+    "href": "projects/digital/search-visibility.html#keyword-to-page-map",
+    "title": "Search Visibility and Landing-Page Experience",
+    "section": "Keyword-to-page map",
+    "text": "Keyword-to-page map\n\n\n\n\n\n\n\n\n\n\nExample search intent\nDestination\nPage promise\nPrimary action\n\n\n\n\n“orthodontist near me”\nLocation overview\nService area, hours, directions and services\nSee first-visit details\n\n\n“clear aligners [city]”\nClear-aligner service page\nSuitability, process, cost factors and alternatives\nRequest a consultation\n\n\n“braces for teens [city]”\nBraces service page\nParent questions, treatment options and visit expectations\nRequest a consultation\n\n\n“what happens at orthodontic consultation”\nFirst-visit guide\nSteps, timing, forms and what to bring\nConfirm contact method"
+  },
+  {
+    "objectID": "projects/digital/search-visibility.html#proposed-landing-page-sequence",
+    "href": "projects/digital/search-visibility.html#proposed-landing-page-sequence",
+    "title": "Search Visibility and Landing-Page Experience",
+    "section": "Proposed landing-page sequence",
+    "text": "Proposed landing-page sequence\nService and location → suitability and options → consultation action → what to expect → cost and logistics FAQ → consultation action.\nAdd descriptive page titles and one clear main heading per service page. Link the treatment page and first-visit guide in both directions. On mobile, keep the primary action keyboard reachable, give it a visible label and ensure a menu or sticky element never covers form fields.\n\n\n\n\n\n\n\n\n\nPriority\nChange\nExpected impact\nEffort\n\n\n\n\n1\nAlign heading, intro and CTA with treatment intent\nHigh\nLow\n\n\n2\nConnect treatment pages to first-visit information\nHigh\nLow\n\n\n3\nTest navigation and the appointment form on mobile\nHigh\nMedium\n\n\n4\nExpand FAQs once real intake questions are available\nMedium\nMedium\n\n\n\nImpact and effort are qualitative estimates. Confirm with mobile task tests, Search Console landing-page trends and verified consultation inquiries where measurement is authorized.\nBack to Digital Marketing"
+  },
+  {
+    "objectID": "projects/digital/content-strategy.html",
+    "href": "projects/digital/content-strategy.html",
+    "title": "Audience-Focused Content and Lead Generation",
+    "section": "",
+    "text": "Independent portfolio concept · Planned campaign"
+  },
+  {
+    "objectID": "projects/digital/content-strategy.html#problem-and-audience",
+    "href": "projects/digital/content-strategy.html#problem-and-audience",
+    "title": "Audience-Focused Content and Lead Generation",
+    "section": "Problem and audience",
+    "text": "Problem and audience\nProspective digital marketing graduate students need to decide whether the program matches their goals and whether the application process fits their schedule. I developed this concept using lessons from supporting graduate-program events and communications. The deliverables below are original portfolio samples and contain no internal campaign materials.\n\n\n\n\n\n\n\n\n\nStage\nAudience question\nContent pillar\nPrimary action\n\n\n\n\nDiscover\nWhat kinds of work can this program prepare me for?\nCareer and curriculum fit\nView sample project topics\n\n\nConsider\nHow do classes connect to applied work?\nLearning through projects\nExplore a student project example\n\n\nDecide\nWhat should I do before applying?\nProcess and practical details\nRegister for an official information session\n\n\nFollow up\nI missed the event. What can I review?\nAccess and readiness\nRead the recap and application checklist"
+  },
+  {
+    "objectID": "projects/digital/content-strategy.html#samples",
+    "href": "projects/digital/content-strategy.html#samples",
+    "title": "Audience-Focused Content and Lead Generation",
+    "section": "Samples",
+    "text": "Samples\n\nCarousel concept, “What marketing analysts actually measure.” Open with a decision about campaign traffic. Show three steps: define the question, choose a metric, and explain one uncertainty. Invite readers to see a sample project.\nEmail concept, “Five questions to bring to an information session.” Cover course formats, project expectations, technical preparation, career support and application timing. Give one registration button and a non-registration route to official program information.\n\nLanding-page outline: career fit → project examples → session agenda and logistics → registration action → application FAQ. Use approved program links and remove outdated session details promptly."
+  },
+  {
+    "objectID": "projects/digital/content-strategy.html#four-week-planning-cycle",
+    "href": "projects/digital/content-strategy.html#four-week-planning-cycle",
+    "title": "Audience-Focused Content and Lead Generation",
+    "section": "Four-week planning cycle",
+    "text": "Four-week planning cycle\n\n\n\n\n\n\n\n\n\nWeek\nDeliverable\nDistribution\nReview\n\n\n\n\n1\nCareer-fit carousel and landing page\nOrganic social, program site\nLanding sessions and resource clicks\n\n\n2\nStudent project walkthrough\nSocial and email\nEngagement with the project example\n\n\n3\nSession agenda and reminder\nPermission-based email\nUnique click rate and confirmed registrations\n\n\n4\nRecap and next steps\nProgram site and email\nRecap visits and clicks to official resources\n\n\n\nUse consistent campaign parameters, capture a confirmed registration only after receipt and use authorized attendance totals to assess registration-to-attendance progression. Never send participant information through analytics. Compare comparable sends and track unsubscribes as a guardrail. This concept has no observed campaign results.\nBack to Digital Marketing"
+  },
+  {
+    "objectID": "projects/statistical-modeling.html",
+    "href": "projects/statistical-modeling.html",
+    "title": "Applied Measurement and Structural Modeling",
+    "section": "",
+    "text": "Individual coursework · Case 31 teaching data · R and lavaan\nThe business question was whether the case’s proposed constructs could support an interpretable structural model. I reproduced a two-factor, 12-indicator CFA, checked fit and loadings, then tested the planned structural specification and sensitivity alternatives.\n\n\n\n\n\n\n\n\n\n\nModel\nN\nCFI\nRMSEA\nInterpretation\n\n\n\n\nReproduced measurement model\n106\n.754\n.118\nWeak fit limits confidence in latent scores\n\n\nBaseline structural model\n103\n.764\n.103\nInterpret the paths cautiously given weak overall fit\n\n\nReduced alternative, common sample\n103\n.920\n.099\nFit improves on some measures, with imperfect absolute fit\n\n\n\nThe alternative changed the specification after diagnostic review. I checked it on the baseline sample to isolate some effects of sample differences. Treat it as exploratory and validate it with a fresh sample before using it to support managerial conclusions.\nMeasurement model assessment · Structural model, outputs and code"
+  },
+  {
+    "objectID": "projects/data-readiness.html",
+    "href": "projects/data-readiness.html",
+    "title": "Data Quality and Analytics Readiness",
+    "section": "",
+    "text": "Graduate consulting coursework · Source and readiness audit\nThe management question was which evidence could be used immediately and what still needed approval, a data export or better measurement. I contributed the paid-media evidence audit and used a source inventory to connect each report to a suitable KPI and level of interpretation.\n\n\n\n\n\n\n\n\nSource\nReadiness check\nDecision\n\n\n\n\nWebsite GA4\nCorrect property, period and destination stream\nSummarize observed site activity within verified coverage\n\n\nHistorical Ads reports\nComparable dates, action names, currency and attribution\nUse as context for campaign activity\n\n\nConsultation intake\nAuthorized matching, duplicates and qualification rules\nUse only after verification and approval\n\n\nSurvey plan\nEligibility, instrument logic, review and data authorization\nPrepare field and codebook rules before analysis\n\n\nPublic GA4 sample\nTable dates, schema, record grain and reproducible aggregates\nDemonstrate technical workflow in a separate context\n\n\n\nThe production and demonstration pipelines answer different questions. The readiness audit records missing joins and unresolved permissions explicitly so reporting does not imply that those dependencies were satisfied.\nData-preparation coursework · Ordered public-data funnel"
   },
   {
     "objectID": "projects/cep.html",
     "href": "projects/cep.html",
-    "title": "PhD Orthodontics CEP",
+    "title": "Orthodontic Digital Marketing Strategy",
     "section": "",
-    "text": "COURSEWORK / PROJECT SUMMARY"
+    "text": "Graduate team consulting · Anonymized case"
   },
   {
-    "objectID": "projects/cep.html#the-question",
-    "href": "projects/cep.html#the-question",
-    "title": "PhD Orthodontics CEP",
-    "section": "The question",
-    "text": "The question\nWhat evidence can guide a more useful digital path toward consultation inquiries?"
+    "objectID": "projects/cep.html#business-problem",
+    "href": "projects/cep.html#business-problem",
+    "title": "Orthodontic Digital Marketing Strategy",
+    "section": "Business problem",
+    "text": "Business problem\nAn independent orthodontic practice wanted to reach families and adults in its operating market and improve the path from online research to a consultation. The team studied website experience, search, content, paid media and consumer insights. Expansion-market work was future planning."
   },
   {
-    "objectID": "projects/cep.html#approach",
-    "href": "projects/cep.html#approach",
-    "title": "PhD Orthodontics CEP",
-    "section": "Approach",
-    "text": "Approach\nGroup 6’s Culminating Experience Project covers website/UX, SEO, content, Google Ads, and consumer insights. Han’s contribution focuses on Google Ads measurement and analysis planning."
+    "objectID": "projects/cep.html#my-contribution",
+    "href": "projects/cep.html#my-contribution",
+    "title": "Orthodontic Digital Marketing Strategy",
+    "section": "My contribution",
+    "text": "My contribution\nI led the Google Ads analytics objective within the team. I audited historical campaign fields, checked what platform actions meant, and proposed how to reconcile campaign and site signals with consultation records. Teammates led website experience, organic search, content and survey work. GA4 was the primary secondary data source for the final proposal. Historical Ads reporting supplemented it."
   },
   {
-    "objectID": "projects/cep.html#what-this-work-demonstrates",
-    "href": "projects/cep.html#what-this-work-demonstrates",
-    "title": "PhD Orthodontics CEP",
-    "section": "What this work demonstrates",
-    "text": "What this work demonstrates\nSan Gabriel is the primary market; Chino Hills is a future planning context. Platform actions require validation before interpretation as qualified inquiries, appointments, or patients. This summary contains no performance figures or private exports."
+    "objectID": "projects/cep.html#journey-and-channel-priorities",
+    "href": "projects/cep.html#journey-and-channel-priorities",
+    "title": "Orthodontic Digital Marketing Strategy",
+    "section": "Journey and channel priorities",
+    "text": "Journey and channel priorities\n\n\n\n\n\n\n\n\n\n\nJourney\nVisitor question\nChannel and next step\nEvidence needed\n\n\n\n\nDiscover\nWho offers the treatment near me?\nLocal search → relevant service page\nSearch landing sessions by market\n\n\nEvaluate\nIs this suitable and practical for me?\nTreatment page → first-visit information\nNavigation and content engagement\n\n\nInquire\nHow do I schedule an initial consultation?\nConsultation page → clear phone/form options\nVerified receipt of a consultation inquiry\n\n\nQualify\nIs the request suitable for the practice?\nStaff intake → documented qualification\nAuthorized deduplicated intake records\n\n\n\n\nFirst validate the inquiry path. Then improve discoverability for service-intent searches, and use paid search to test demand only once outcomes can be verified. Confirmed inquiries can serve as an interim outcome. Qualified consultation leads require documented eligibility criteria and an authorized match to intake."
   },
   {
-    "objectID": "projects/cep.html#explore",
-    "href": "projects/cep.html#explore",
-    "title": "PhD Orthodontics CEP",
-    "section": "Explore",
-    "text": "Explore\nOpen the public-safe CEP dashboard.\nBack to selected work"
+    "objectID": "projects/cep.html#evidence-limits",
+    "href": "projects/cep.html#evidence-limits",
+    "title": "Orthodontic Digital Marketing Strategy",
+    "section": "Evidence limits",
+    "text": "Evidence limits\nHistorical ad reports contain platform actions. The team could not validate those actions as consultations, bookings, or new patients. These proposals were presented for review. Implementation and business lift were outside the evidence available for this case.\nPaid-search decisions · Measurement evidence audit"
   },
   {
     "objectID": "projects/bigquery.html",
     "href": "projects/bigquery.html",
-    "title": "BigQuery Learning Notes",
+    "title": "From GA4 Events to an Analytics Mart",
     "section": "",
-    "text": "COURSEWORK / PROJECT SUMMARY"
+    "text": "Graduate team coursework · Historical public demonstration data\nThe management question was how to monitor acquisition and behavior in one report while keeping user, session, and event measures interpretable. The team’s analytics mart defined reusable session, daily KPI and ordered funnel views on the public Google Merchandise Store sample. I contributed the dashboard refinement and checked the result tables, filter behavior and visual labels against the source views.\n\n\n\n\n\n\n\n\nLayer\nGrain\nWhat it supports\n\n\n\n\nEvent export\nOne GA4 event row\nTyped parameter extraction and event QA\n\n\nSession view\nOne eligible composite session key\nDevice, landing page, activity and purchase outcomes\n\n\nDaily KPI view\nOne day at the chart’s specified grain\nTrend checks and reconciliation\n\n\nDemo funnel view\nOne ordered stage across the window\nA user-level sequence with a separate reporting scope\n\n\n\nThe dashboard groups trend and driver views around observed sessions, purchasing sessions, session purchase rate, device, acquisition and landing pages. Its fixed historical funnel tracks pseudonymous users across the observation window and can span sessions. The new portfolio analysis requires the sequence to occur entirely within a session.\nThe project uses obfuscated public sample records. I reuse the session model and compare report counts with source views before publishing new results. Read the dashboard case study for how those views became management reports.\nAnalytics Mart methods"
   },
   {
-    "objectID": "projects/bigquery.html#the-question",
-    "href": "projects/bigquery.html#the-question",
-    "title": "BigQuery Learning Notes",
-    "section": "The question",
-    "text": "The question\nHow can cloud-query work be organized so another reader can follow it?"
+    "objectID": "listings.html",
+    "href": "listings.html",
+    "title": "Selected work",
+    "section": "",
+    "text": "Use the categories or text filter to browse the coursework archive.\nDates refer to preparation of the summaries. Explore the scope dashboard or SCSS practice page."
   },
   {
-    "objectID": "projects/bigquery.html#approach",
-    "href": "projects/bigquery.html#approach",
-    "title": "BigQuery Learning Notes",
-    "section": "Approach",
-    "text": "Approach\nBigQuery coursework extends SQL learning into a cloud analytics environment. Quarto reporting provides a place to explain the question, query approach, and interpretation."
+    "objectID": "listings.html#how-this-collection-stays-consistent",
+    "href": "listings.html#how-this-collection-stays-consistent",
+    "title": "Selected work",
+    "section": "How this collection stays consistent",
+    "text": "How this collection stays consistent\nQuarto builds the cards from front matter in projects/*.qmd. A title identifies the work, the description explains its relevance, categories support filtering, and the date supplies consistent display metadata. Adding another matching document updates the listing when the website is rendered.\nlisting:\n  contents: projects/*.qmd\n  type: grid\n  categories: true\n  filter-ui: true\n  sort: \"title asc\"\nA grid helps visitors scan a small portfolio. A default list works well for longer editorial summaries; a table is useful when comparing many entries by structured fields. This collection uses native document metadata, so the title on a card and the title on its destination stay aligned.\n---\ntitle: \"SQL Learning Portfolio\"\ndescription: \"Querying structured data and explaining the logic behind an answer.\"\ndate: 2026-10-25\ncategories: [SQL, Data]\n---\nLearn more: Quarto document listings · Posit listings tutorial"
   },
   {
-    "objectID": "projects/bigquery.html#what-this-work-demonstrates",
-    "href": "projects/bigquery.html#what-this-work-demonstrates",
-    "title": "BigQuery Learning Notes",
-    "section": "What this work demonstrates",
-    "text": "What this work demonstrates\nA query result needs context: what was counted, which data were selected, and what the result can support. These are learning notes, not a claim of client performance or production engineering."
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Han Mai",
+    "section": "",
+    "text": "CAL POLY POMONA · GRADUATE STUDENT\n\n\nI’m Han Mai, an MS student in Digital Marketing & Analytics at Cal Poly Pomona. My background in hospitality marketing and campus communications taught me to start with what an audience needs. I now use campaign data, web analytics, and customer research to decide what to measure and what to test next.\nI am interested in marketing analytics and customer insights roles, helping teams ask better questions, evaluate digital activity, and communicate practical next steps.\nExplore Marketing Analytics Explore Digital Marketing View Resume\n\n\n\n\n\n\nProfessional portrait of Han Mai"
   },
   {
-    "objectID": "projects/bigquery.html#explore",
-    "href": "projects/bigquery.html#explore",
-    "title": "BigQuery Learning Notes",
-    "section": "Explore",
-    "text": "Explore\nBrowse the SQL and BigQuery coursework repository.\nBack to selected work"
+    "objectID": "index.html#turning-marketing-questions-into-clear-useful-evidence",
+    "href": "index.html#turning-marketing-questions-into-clear-useful-evidence",
+    "title": "Han Mai",
+    "section": "",
+    "text": "I’m Han Mai, an MS student in Digital Marketing & Analytics at Cal Poly Pomona. My background in hospitality marketing and campus communications taught me to start with what an audience needs. I now use campaign data, web analytics, and customer research to decide what to measure and what to test next.\nI am interested in marketing analytics and customer insights roles, helping teams ask better questions, evaluate digital activity, and communicate practical next steps.\nExplore Marketing Analytics Explore Digital Marketing View Resume"
+  },
+  {
+    "objectID": "index.html#skills-in-practice",
+    "href": "index.html#skills-in-practice",
+    "title": "Han Mai",
+    "section": "Skills in practice",
+    "text": "Skills in practice\n\n\nMarketing measurement\nGA4 and Google Ads coursework: measurement planning, platform interpretation, and separating reported actions from verified outcomes.\n\n\nData & reporting\nSQL, BigQuery, R, and Quarto: querying data, explaining analyses, and producing organized, reproducible reports.\n\n\nCustomer insights\nQualtrics and survey research: constructs, questionnaire design, and connecting research questions to useful evidence."
+  },
+  {
+    "objectID": "index.html#education-current-focus",
+    "href": "index.html#education-current-focus",
+    "title": "Han Mai",
+    "section": "Education & current focus",
+    "text": "Education & current focus\nMS in Digital Marketing & Analytics — in progress\nCalifornia State Polytechnic University, Pomona\nBachelor of Tourism & Hospitality Management\nRMIT University Vietnam\nMy experience includes marketing coordination at Sofitel Saigon Plaza, community engagement for Cal Poly Pomona’s MSDM program, and email and website analysis during a micro-internship at Trauma Resource Institute. View experience and professional links."
+  },
+  {
+    "objectID": "index.html#selected-projects",
+    "href": "index.html#selected-projects",
+    "title": "Han Mai",
+    "section": "Selected projects",
+    "text": "Selected projects\n\n\nE-commerce funnel\nTrace 77,020 product-view sessions through a strict four-stage funnel using BigQuery and R.\n\n\nPaid-search decision brief\nPlan search campaigns around consultation intent and validate the actions used for optimization.\n\n\nApplied statistical modeling\nEvaluate how weak measurement fit limits the conclusions a structural model can support."
   },
   {
     "objectID": "scss.html",
@@ -161,122 +329,164 @@
     "text": "Choose the simplest tool that works\nUse YAML for supported theme and layout options, SCSS variables for shared theme values, and classes for recurring components. Use a focused CSS selector only when the generated HTML needs a specific adjustment. This keeps content readable and future changes manageable.\nLearn more: Quarto HTML themes · Posit website customization tutorial"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Han Mai",
+    "objectID": "projects/ads-evidence.html",
+    "href": "projects/ads-evidence.html",
+    "title": "Paid-Search Performance and Evidence Audit",
     "section": "",
-    "text": "CAL POLY POMONA · GRADUATE STUDENT\n\n\nI am pursuing an MS in Digital Marketing & Analytics at Cal Poly Pomona. My coursework connects marketing measurement, customer research, and reproducible reporting so audiences can understand what the evidence supports and what still needs to be tested.\nI am interested in marketing analytics and customer insights roles, helping teams ask better questions, evaluate digital activity, and communicate practical next steps.\nExplore selected work View the CEP dashboard\n\n\n\n\n\n\nHan Mai"
-  },
-  {
-    "objectID": "index.html#turning-marketing-questions-into-clear-useful-evidence",
-    "href": "index.html#turning-marketing-questions-into-clear-useful-evidence",
-    "title": "Han Mai",
-    "section": "",
-    "text": "I am pursuing an MS in Digital Marketing & Analytics at Cal Poly Pomona. My coursework connects marketing measurement, customer research, and reproducible reporting so audiences can understand what the evidence supports and what still needs to be tested.\nI am interested in marketing analytics and customer insights roles, helping teams ask better questions, evaluate digital activity, and communicate practical next steps.\nExplore selected work View the CEP dashboard"
-  },
-  {
-    "objectID": "index.html#skills-in-practice",
-    "href": "index.html#skills-in-practice",
-    "title": "Han Mai",
-    "section": "Skills in practice",
-    "text": "Skills in practice\n\n\nMarketing measurement\nGA4 and Google Ads coursework: measurement planning, platform interpretation, and separating reported actions from verified outcomes.\n\n\nData & reporting\nSQL, BigQuery, R, and Quarto: querying data, explaining analyses, and producing organized, reproducible reports.\n\n\nCustomer insights\nQualtrics and survey research: constructs, questionnaire design, and connecting research questions to useful evidence."
-  },
-  {
-    "objectID": "index.html#education-current-focus",
-    "href": "index.html#education-current-focus",
-    "title": "Han Mai",
-    "section": "Education & current focus",
-    "text": "Education & current focus\nMS in Digital Marketing & Analytics — in progress\nCalifornia State Polytechnic University, Pomona\nAs a Group 6 contributor on the PhD Orthodontics Culminating Experience Project, I work on Google Ads measurement and analysis planning. The project connects website experience, search visibility, content, paid media, and consumer insights."
-  },
-  {
-    "objectID": "index.html#find-the-work-relevant-to-you",
-    "href": "index.html#find-the-work-relevant-to-you",
-    "title": "Han Mai",
-    "section": "Find the work relevant to you",
-    "text": "Find the work relevant to you\nBrowse the project listing by topic, or visit the CEP dashboard for a compact view of the project’s scope and evidence boundaries. The CSS / SCSS page explains the design choices that make this site readable and consistent."
-  },
-  {
-    "objectID": "listings.html",
-    "href": "listings.html",
-    "title": "Selected work",
-    "section": "",
-    "text": "A listing gives visitors a quick way to browse projects by topic and identify relevant work. Use the categories or text filter to narrow this collection. Each card opens a short project summary explaining the question, methods, and limits of the evidence.\nThese entries describe coursework and an ongoing team project. Dates below refer to preparation of these portfolio summaries, not completion of the underlying projects."
-  },
-  {
-    "objectID": "listings.html#how-this-collection-stays-consistent",
-    "href": "listings.html#how-this-collection-stays-consistent",
-    "title": "Selected work",
-    "section": "How this collection stays consistent",
-    "text": "How this collection stays consistent\nQuarto builds the cards from front matter in projects/*.qmd. A title identifies the work, the description explains its relevance, categories support filtering, and the date supplies consistent display metadata. Adding another matching document updates the listing when the website is rendered.\nlisting:\n  contents: projects/*.qmd\n  type: grid\n  categories: true\n  filter-ui: true\n  sort: \"title asc\"\nA grid helps visitors scan a small portfolio. A default list works well for longer editorial summaries; a table is useful when comparing many entries by structured fields. This collection uses native document metadata, so the title on a card and the title on its destination stay aligned.\n---\ntitle: \"SQL Learning Portfolio\"\ndescription: \"Querying structured data and explaining the logic behind an answer.\"\ndate: 2026-10-25\ncategories: [SQL, Data]\n---\nLearn more: Quarto document listings · Posit listings tutorial"
+    "text": "Graduate team consulting · Individual AO4 contribution\nI audited the relationship between historical Google Ads reporting fields and the practice’s consultation objective. The management question was whether existing campaign data could support changes in spending or targeting.\n\n\n\n\n\n\n\n\nMetric\nFormula\nWhat it supports\n\n\n\n\nCTR\nClicks / impressions\nRelevance and click response within the selected reporting scope\n\n\nAverage CPC\nCost / clicks\nAverage cost of a recorded ad click\n\n\nCost per reported action\nCost / reported actions\nCost relative to eligible platform actions and their configured definition\n\n\nCost per qualified lead\nIn-scope cost / validated qualified leads\nEfficiency after eligible inquiries are confirmed and qualified\n\n\n\nA denominator of zero leaves the metric undefined. I would reconcile date ranges, currency, attribution windows and action definitions before comparing periods. Where action settings include different behaviors, calculate and interpret those actions separately. For example, a directions request and a confirmed form submission have different meanings.\nHistorical platform reporting had activity, but the linkage to received inquiries was unverified. GA4 was the primary secondary evidence source, with historical Ads as context. Without approved, deduplicated intake records, I would report platform action metrics with their scope and leave lead cost and patient acquisition unestimated.\nRead the campaign decision brief"
   },
   {
     "objectID": "projects/blueprint.html",
     "href": "projects/blueprint.html",
-    "title": "GA4 Analytics Blueprint",
+    "title": "GA4 Measurement and Tracking QA",
     "section": "",
-    "text": "COURSEWORK / PROJECT SUMMARY"
+    "text": "Graduate team coursework · Blueprint and QA design\nI coordinated the blueprint’s Quarto integration and final review. Teammates contributed the event map, KPI tree and validation checklist. Our business question was what a practice should track before interpreting the path from an interested visitor to a qualified consultation lead.\n\n\n\n\n\n\n\n\n\nObjective\nSignal\nQA test\nInterpretation\n\n\n\n\nFind relevant treatment information\nGA4 page view by service path\nCompare visible URL, stream and DebugView event\nPage reach\n\n\nStart a consultation inquiry\nButton or phone link interaction\nTrigger once per click in Tag Assistant and check parameters\nIntent signal\n\n\nConfirm receipt\nApplication-confirmed form event\nCheck a permitted test from submit through successful receipt\nInterim inquiry evidence\n\n\nCount qualified consultations\nDeduplicated, eligible intake record\nReconcile authorized records and apply eligibility\nBusiness outcome\n\n\n\nA container or tag firing by itself cannot establish correct downstream reporting. Check the destination stream, controlled trigger, event name, parameters and volume after processing. Use only test data for QA, with no personal values in URLs or event payloads. The tracking QA retest found processed page data, but a fresh Tag Assistant debug connection could not be established. The appointment navigation could not be tested end to end, so event parameters and duplicate firing remained unverified. The final course project reviewed a newer GA4 property. End-to-end linkage to intake and qualified inquiries remained unverified.\nBlueprint source · Related data-readiness work"
   },
   {
-    "objectID": "projects/blueprint.html#the-question",
-    "href": "projects/blueprint.html#the-question",
-    "title": "GA4 Analytics Blueprint",
-    "section": "The question",
-    "text": "The question\nWhat should a measurement plan establish before a team interprets outcomes?"
+    "objectID": "projects/dashboard-reporting.html",
+    "href": "projects/dashboard-reporting.html",
+    "title": "Interactive Marketing Dashboard and Reporting",
+    "section": "",
+    "text": "Graduate team coursework · Public GA4 sample · Looker Studio and BigQuery"
   },
   {
-    "objectID": "projects/blueprint.html#approach",
-    "href": "projects/blueprint.html#approach",
-    "title": "GA4 Analytics Blueprint",
-    "section": "Approach",
-    "text": "Approach\nThe analytics blueprint organizes measurement questions, evidence needs, and interpretation boundaries for the PhD Orthodontics project. It is a planning contribution within coursework."
-  },
-  {
-    "objectID": "projects/blueprint.html#what-this-work-demonstrates",
-    "href": "projects/blueprint.html#what-this-work-demonstrates",
-    "title": "GA4 Analytics Blueprint",
-    "section": "What this work demonstrates",
-    "text": "What this work demonstrates\nA blueprint proposes how to measure; it does not prove that events fire correctly or that qualified leads have been recorded. The client GA4 property/tag mismatch requires correction and validation before trustworthy prospective measurement."
-  },
-  {
-    "objectID": "projects/blueprint.html#explore",
-    "href": "projects/blueprint.html#explore",
-    "title": "GA4 Analytics Blueprint",
-    "section": "Explore",
-    "text": "Explore\nView the blueprint source repository.\nBack to selected work"
+    "objectID": "projects/dashboard-reporting.html#business-question-and-my-work",
+    "href": "projects/dashboard-reporting.html#business-question-and-my-work",
+    "title": "Interactive Marketing Dashboard and Reporting",
+    "section": "Business question and my work",
+    "text": "Business question and my work\nHow can a marketing manager identify changes in acquisition and purchasing, then investigate a specific driver? I refined the dashboard layout, chart labels and percentage fields. I checked the viewer flow and reconciled headline metrics and selected filter outcomes against BigQuery. The team built the upstream data mart.\n\n\n\n\n\n\n\n\nView\nDecision supported\nEvidence and controls\n\n\n\n\nExecutive overview\nSpot activity or purchase changes worth investigating\nSessions, purchasing sessions, session purchase rate, date and segment filters\n\n\nLanding pages and countries\nExamine a driver with sufficient observations\nSession and purchase tables with a page-specific date control\n\n\nOrdered e-commerce funnel\nIdentify the largest observed stage loss\nFull-window stage progression with a fixed reporting period\n\n\n\nThe dataset is the historical, obfuscated Google Merchandise Store sample. The dashboard funnel counted pseudonymous users and allowed stages to span sessions. My separate ordered funnel report uses sessions throughout. This difference changes the denominator and interpretation. I used labels and filter scoping to keep them clear.\nThe dashboard is restricted to authorized viewers. The companion report shows the actual viewer states, filter checks and SQL reconciliation.\nDashboard companion report and screenshots · Validation code and source"
   },
   {
     "objectID": "projects/sql.html",
     "href": "projects/sql.html",
-    "title": "SQL Learning Portfolio",
+    "title": "SQL and BigQuery Analytics",
     "section": "",
-    "text": "COURSEWORK / PROJECT SUMMARY"
+    "text": "Individual coursework · Google Merchandise Store historical public sample\nHow do purchase patterns compare across devices when sessions share a consistent definition? In the SQL Pack I filtered daily export tables by constant suffix, extracted typed parameters from GA4’s nested event_params, grouped by device and joined purchase sessions to session starts by pseudonymous user and session ID. I deduplicated purchase-side keys before joining so duplicate purchase events could not multiply session rows.\nDuring January 11–17, 2021, the matched purchase share was 92 of 11,041 mobile starts (0.83%) and 129 of 15,740 desktop starts (0.82%). This view uses sessions with a recorded start in the selected week. The separate ordered funnel uses product-view eligibility over all 92 days.\nThe pack includes eight queries covering daily event trends, page paths, parameters, device, acquisition, value and ordered progression. Each query was rerun and checked against its reported output.\nSQL Pack, results and query code · First five BigQuery queries · SQL learning portfolio"
   },
   {
-    "objectID": "projects/sql.html#the-question",
-    "href": "projects/sql.html#the-question",
-    "title": "SQL Learning Portfolio",
-    "section": "The question",
-    "text": "The question\nHow can a structured query turn a business question into a reproducible answer?"
+    "objectID": "projects/survey.html",
+    "href": "projects/survey.html",
+    "title": "Survey Design and Customer Insights",
+    "section": "",
+    "text": "Graduate team survey planning · Original public sample items\nThe study asks which information people need to judge whether a service provider fits their needs. Our team developed a draft questionnaire and proposed Qualtrics logic. I apply that workflow below with original educational examples. The public sample contains no respondent records.\n\n\n\n\n\n\n\n\nConstruct\nExample item\nCoding\n\n\n\n\nProcess clarity\n“I understand what happens at an initial consultation.”\n1 strongly disagree through 5 strongly agree\n\n\nInformation confidence\n“I can find enough information to compare providers.”\nSame 1–5 agreement scale\n\n\nNext-step intention\n“How likely are you to contact a provider in the next three months?”\n1 very unlikely through 5 very likely\n\n\nInformation need\n“Which detail would help you decide whether to book?”\nCategorical options plus a coded other response\n\n\n\nExplain the study purpose and obtain consent before eligibility screening. Route ineligible respondents to exit. Keep missing, skipped by logic and prefer-not-to-answer codes distinct. Check question wording, response options and mobile flow through cognitive pretesting. For multi-item constructs, evaluate reliability alongside construct validity and factor structure before creating scores. Report descriptive distributions and cross-tabulations only for authorized data and adequate cell sizes.\nThe sample is an instrument and analysis plan. Recruitment authorization and respondent eligibility were unresolved in the course work, so this page reports no survey findings.\nBack to Marketing Analytics"
   },
   {
-    "objectID": "projects/sql.html#approach",
-    "href": "projects/sql.html#approach",
-    "title": "SQL Learning Portfolio",
-    "section": "Approach",
-    "text": "Approach\nCoursework practice with selecting, filtering, grouping, and summarizing relational data. The portfolio communicates query logic alongside outputs so a reader can follow the reasoning."
+    "objectID": "projects/digital/paid-search.html",
+    "href": "projects/digital/paid-search.html",
+    "title": "Paid-Search Campaign Strategy",
+    "section": "",
+    "text": "Individual decision brief based on graduate consulting · Proposed campaign structure"
   },
   {
-    "objectID": "projects/sql.html#what-this-work-demonstrates",
-    "href": "projects/sql.html#what-this-work-demonstrates",
-    "title": "SQL Learning Portfolio",
-    "section": "What this work demonstrates",
-    "text": "What this work demonstrates\nSQL helps define the unit of analysis and the conditions behind a result. An aggregate answers a specific question only when its filters and grouping match that question."
+    "objectID": "projects/digital/paid-search.html#decision",
+    "href": "projects/digital/paid-search.html#decision",
+    "title": "Paid-Search Campaign Strategy",
+    "section": "Decision",
+    "text": "Decision\nA local practice needs more confirmed consultation inquiries and eventually more qualified leads. My individual focus was to determine which paid-search actions the team could trust and how to build a campaign test around a verified outcome.\n\n\n\n\n\n\n\n\n\nIntent\nExample query\nDestination\nProposed creative\n\n\n\n\nBranded\n“[Practice name] appointment”\nFirst visit or contact\n“Plan Your First Visit” · “See visit details and request a time.”\n\n\nTreatment-specific\n“clear aligners [city]”\nLocal treatment page\n“Explore Clear Aligner Options” · “Learn what an initial visit covers.”\n\n\nLocal consultation\n“orthodontic consultation near me”\nConsultation page\n“Request an Orthodontic Consultation” · “See location and contact options.”\n\n\n\nTreat branded and nonbranded groups separately. Review query relevance, match types, geographic targeting and assets before changing bids. Use a documented negative-keyword review for irrelevant intent, and make sure every ad promise can be verified on its landing page."
   },
   {
-    "objectID": "projects/sql.html#explore",
-    "href": "projects/sql.html#explore",
-    "title": "SQL Learning Portfolio",
-    "section": "Explore",
-    "text": "Explore\nView the source portfolio.\nBack to selected work"
+    "objectID": "projects/digital/paid-search.html#measurement-and-optimization",
+    "href": "projects/digital/paid-search.html#measurement-and-optimization",
+    "title": "Paid-Search Campaign Strategy",
+    "section": "Measurement and optimization",
+    "text": "Measurement and optimization\nImpression → click → platform action → confirmed inquiry → qualified lead → patient acquisition. Review impressions and clicks for reach and relevance. Reconcile calls and form confirmations against approved, deduplicated intake records before using them as primary targets. Define qualification with the practice. Patient acquisition requires a later, authorized match.\nOnce tracking passes, test one landing-page variant for comparable nonbrand traffic under stable targeting. Use confirmed consultations per eligible landing session as the primary outcome, and monitor costs, qualified-lead share and form errors. Predefine the duration and minimum worthwhile effect. If volumes are too low, run task tests and use a longer observation period. Campaign launches and performance lift remain unverified.\nSee the paid-search evidence audit"
+  },
+  {
+    "objectID": "digital-marketing.html",
+    "href": "digital-marketing.html",
+    "title": "Digital Marketing",
+    "section": "",
+    "text": "These projects show how I turn an audience need into a campaign decision, then define the evidence needed to evaluate it.\n\n\nOrthodontic digital strategy\nGraduate team consulting. Map the path from search to consultation and define useful signals along the way.\n\n\nSearch visibility and landing pages\nIndependent public-page review and prioritization for an appointment-led business.\n\n\nAudience content and lead generation\nOriginal campaign concept for prospective graduate students comparing programs.\n\n\nPaid-search campaign strategy\nAnonymized planning brief with ad concepts, landing-page alignment, and an experiment."
+  },
+  {
+    "objectID": "website-traffic.html",
+    "href": "website-traffic.html",
+    "title": "Website Traffic Analytics",
+    "section": "",
+    "text": "Audit date December 10, 2026. I found no Google Analytics or Tag Manager installation in the original published portfolio and could not identify a matching portfolio GA4 stream in the Analytics accounts available during the audit. There is no verified traffic observation period or portfolio aggregate export. Users, sessions, engagement, acquisition and interactions remain unavailable. These fields should never be filled with zeros or values from another website.\nThe portfolio is intended for prospective employers and marketing teams. Its most useful engagement indicators will be which landing pages lead people to project work, which projects prompt further exploration, and whether people use the resume link."
+  },
+  {
+    "objectID": "website-traffic.html#observation-and-data-availability",
+    "href": "website-traffic.html#observation-and-data-availability",
+    "title": "Website Traffic Analytics",
+    "section": "",
+    "text": "Audit date December 10, 2026. I found no Google Analytics or Tag Manager installation in the original published portfolio and could not identify a matching portfolio GA4 stream in the Analytics accounts available during the audit. There is no verified traffic observation period or portfolio aggregate export. Users, sessions, engagement, acquisition and interactions remain unavailable. These fields should never be filled with zeros or values from another website.\nThe portfolio is intended for prospective employers and marketing teams. Its most useful engagement indicators will be which landing pages lead people to project work, which projects prompt further exploration, and whether people use the resume link."
+  },
+  {
+    "objectID": "website-traffic.html#measurement-and-quality-checks",
+    "href": "website-traffic.html#measurement-and-quality-checks",
+    "title": "Website Traffic Analytics",
+    "section": "Measurement and quality checks",
+    "text": "Measurement and quality checks\n\n\n\n\n\n\n\n\nQuestion\nIndicator\nReporting rule\n\n\n\n\nHow did people arrive?\nUsers, new users, sessions by source, medium and channel\nUse session-scoped acquisition for session comparisons\n\n\nWhere did they start?\nSessions by landing page and device\nRestrict to the portfolio hostname and repository path\n\n\nDid they explore?\nEngaged sessions, engagement rate and engagement time\nDivide engaged sessions by sessions. Use the exact GA4 definition shown with engagement time\n\n\nDid they view selected work?\nSessions with a project click or resume action\nDeduplicate at session grain if measuring session share\n\n\nDid a search result lead to a visit?\nSearch Console clicks and impressions\nUse Google Search data for the verified URL prefix\n\n\n\nDownload the event dictionary for triggers, parameters and validation status."
+  },
+  {
+    "objectID": "website-traffic.html#collection-and-reproducibility",
+    "href": "website-traffic.html#collection-and-reproducibility",
+    "title": "Website Traffic Analytics",
+    "section": "Collection and reproducibility",
+    "text": "Collection and reproducibility\n\nConfirm the GA4 property and web stream for this exact GitHub Pages URL. Verify a single destination tag and preserve the existing property if one is confirmed.\nValidate one deliberate desktop and mobile test in Tag Assistant and GA4 Realtime or DebugView. Confirm page views, project links, Resume, outbound links and the PDF action. Record the tests separately and keep personal values out of analytics.\nOnce data is available, capture the exact coverage dates and portfolio page filter. Export an authorized aggregate using one row per reporting scope. Do not sum segmented users to calculate the portfolio total.\nSupply a CSV with columns start_date,end_date,users,new_users,sessions,engaged_sessions,views to summarize.R. Run Rscript analysis/traffic/summarize.R authorized-aggregate.csv. The script checks counts, dates and the engagement denominator. The repository stores no visitor-level data.\nReview after four to six weeks of valid collection. Investigate high-traffic pages with weak continuation before changing navigation. Small samples and internal testing limit comparisons.\n\nUntil a portfolio stream and data are verified, a portfolio dashboard and performance findings remain pending. The e-commerce funnel uses a different dataset and a different reporting scope."
+  },
+  {
+    "objectID": "ecommerce-slides.html#where-should-the-team-look-first",
+    "href": "ecommerce-slides.html#where-should-the-team-look-first",
+    "title": "From Product Views to Purchases",
+    "section": "Where should the team look first?",
+    "text": "Where should the team look first?\nAn e-commerce manager wants to improve the buying journey before spending more to attract visitors.\n\nMeasure how often shoppers progress.\nLocate the largest observed loss.\nSelect a focused investigation and test.\n\n\nUse this as an example of how a team can choose where to investigate. The analysis is descriptive and does not diagnose the cause of abandonment."
+  },
+  {
+    "objectID": "ecommerce-slides.html#what-the-data-represent",
+    "href": "ecommerce-slides.html#what-the-data-represent",
+    "title": "From Product Views to Purchases",
+    "section": "What the data represent",
+    "text": "What the data represent\nGoogle Merchandise Store public GA4 sample\n92 days from November 1, 2020 through January 31, 2021.\nHistorical, obfuscated event exports analyzed in the BigQuery US Sandbox. The analytical audience is e-commerce marketing, performance and UX teams.\nGoogle’s public dataset documentation"
+  },
+  {
+    "objectID": "ecommerce-slides.html#follow-each-session-in-order",
+    "href": "ecommerce-slides.html#follow-each-session-in-order",
+    "title": "From Product Views to Purchases",
+    "section": "Follow each session in order",
+    "text": "Follow each session in order\nProduct view → Cart → Checkout → Purchase\n\nUse the combined pseudonymous user and session ID.\nRequire a product view to enter and count each session once.\nChoose the first qualifying event at each step, strictly after its predecessor.\n\n\nExplain why separate event totals overcount progression. A tied timestamp cannot establish order, and the funnel can include different products within the same session."
+  },
+  {
+    "objectID": "ecommerce-slides.html#entrants.-2778-completions.",
+    "href": "ecommerce-slides.html#entrants.-2778-completions.",
+    "title": "From Product Views to Purchases",
+    "section": "77,020 entrants. 2,778 completions.",
+    "text": "77,020 entrants. 2,778 completions.\n\nSource: public GA4 sample, executed BigQuery SQL and R aggregate checks."
+  },
+  {
+    "objectID": "ecommerce-slides.html#the-largest-loss-comes-before-cart",
+    "href": "ecommerce-slides.html#the-largest-loss-comes-before-cart",
+    "title": "From Product Views to Purchases",
+    "section": "The largest loss comes before cart",
+    "text": "The largest loss comes before cart\n\n\n81.33%\nProduct-view sessions without a qualifying cart.\n\n62,640\nSessions between product view and cart.\n\n\nReview variant selection, availability messaging and cart-button visibility."
+  },
+  {
+    "objectID": "ecommerce-slides.html#device-differences-are-small",
+    "href": "ecommerce-slides.html#device-differences-are-small",
+    "title": "From Product Views to Purchases",
+    "section": "Device differences are small",
+    "text": "Device differences are small\n\n\n\nDevice\nProduct-view sessions\nOrdered purchase\nCompletion\n\n\n\n\nDesktop\n44,819\n1,567\n3.50%\n\n\nMobile\n30,501\n1,150\n3.77%\n\n\nTablet\n1,700\n61\n3.59%\n\n\n\nCompletion divides ordered purchases by eligible product-view sessions within each device."
+  },
+  {
+    "objectID": "ecommerce-slides.html#verify-the-measurement",
+    "href": "ecommerce-slides.html#verify-the-measurement",
+    "title": "From Product Views to Purchases",
+    "section": "Verify the measurement",
+    "text": "Verify the measurement\n\nThe raw data contain 5,692 purchase events.\n4,848 sessions recorded a valid purchase event.\n2,778 sessions reached purchase through all four steps in order.\n\n25,101 session-timestamp groups shared a timestamp across stage names. Validate event sequencing before interpreting subtle differences."
+  },
+  {
+    "objectID": "ecommerce-slides.html#investigate-then-test",
+    "href": "ecommerce-slides.html#investigate-then-test",
+    "title": "From Product Views to Purchases",
+    "section": "Investigate, then test",
+    "text": "Investigate, then test\n\nWalk through instrumented journeys on desktop and mobile.\nObserve where users hesitate between selecting a variant and adding to cart.\nTest one change with visitor-level assignment. Measure ordered cart progression and monitor purchase completion as a guardrail.\n\n\nTalk through why the largest observed drop is a starting point, then briefly show the report and actual theme source."
+  },
+  {
+    "objectID": "ecommerce-slides.html#reproduce-the-work",
+    "href": "ecommerce-slides.html#reproduce-the-work",
+    "title": "From Product Views to Purchases",
+    "section": "Reproduce the work",
+    "text": "Reproduce the work\nRead the HTML report · Codebook\nGoogleSQL · Aggregate data · R checks\nPresentation QMD · SCSS theme · Back to portfolio"
   }
 ]

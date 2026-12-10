@@ -1,0 +1,31 @@
+---
+title: Han Mai
+subtitle: Digital Marketing & Analytics
+description: Professional resume for Han Mai, including graduate education, marketing experience, consulting, and analytical projects.
+toc: false
+---
+
+[Download PDF resume](assets/han-mai-resume.pdf){.btn .btn-primary} · [GitHub](https://github.com/hanamai111)
+
+## Education
+
+- **Cal Poly Pomona** · MS, Digital Marketing & Analytics, in progress.
+- **RMIT University Vietnam** · Bachelor of Tourism & Hospitality Management, 2024.
+
+## Selected experience
+
+- **MSDM Brand Community Engagement Specialist / Ambassador**, Cal Poly Pomona · Jan–Jun 2026. Supported graduate-program event promotion, audience communications, and email and social campaigns.
+- **Digital Marketing & Analytics Micro-Intern**, Trauma Resource Institute · Oct–Dec 2025. Analyzed email engagement and reviewed web and donation-funnel activity to inform fundraising recommendations.
+- **Marketing Coordinator**, Sofitel Saigon Plaza · Apr–Sep 2024. Planned campaign content, coordinated event assets, and researched competitors.
+- **Graduate client consulting**, Cal Poly Pomona, Group 6 · Fall 2026. Led the paid-search analytics objective, audited measurement limitations, and proposed an inquiry-validation workflow.
+
+## Selected projects
+
+- **E-commerce Funnel Analysis.** Used BigQuery and R to quantify four strict, ordered stages across 77,020 eligible sessions in a public GA4 sample.
+- **GA4 Reporting Prototype.** Refined a Looker Studio dashboard and reconciled headline measures with BigQuery sample outputs.
+- **Applied Statistical Modeling.** Assessed measurement and structural model fit in R and compared sensitivity specifications.
+
+## Skills
+
+**Analytics:** GA4, SQL, BigQuery, R, Quarto, Looker Studio, Excel.  
+**Marketing and research:** Google Ads measurement, campaign reporting, customer insights, Qualtrics, survey design, audience messaging and event promotion.

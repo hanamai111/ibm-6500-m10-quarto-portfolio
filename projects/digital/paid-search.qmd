@@ -1,0 +1,26 @@
+---
+title: Paid-Search Campaign Strategy
+description: An anonymized search strategy and experiment for marketing teams that need more reliable consultation evidence.
+---
+
+**Individual decision brief based on graduate consulting · Proposed campaign structure**
+
+## Decision
+
+A local practice needs more confirmed consultation inquiries and eventually more qualified leads. My individual focus was to determine which paid-search actions the team could trust and how to build a campaign test around a verified outcome.
+
+| Intent | Example query | Destination | Proposed creative |
+|---|---|---|---|
+| Branded | “[Practice name] appointment” | First visit or contact | “Plan Your First Visit” · “See visit details and request a time.” |
+| Treatment-specific | “clear aligners [city]” | Local treatment page | “Explore Clear Aligner Options” · “Learn what an initial visit covers.” |
+| Local consultation | “orthodontic consultation near me” | Consultation page | “Request an Orthodontic Consultation” · “See location and contact options.” |
+
+Treat branded and nonbranded groups separately. Review query relevance, match types, geographic targeting and assets before changing bids. Use a documented negative-keyword review for irrelevant intent, and make sure every ad promise can be verified on its landing page.
+
+## Measurement and optimization
+
+**Impression → click → platform action → confirmed inquiry → qualified lead → patient acquisition.** Review impressions and clicks for reach and relevance. Reconcile calls and form confirmations against approved, deduplicated intake records before using them as primary targets. Define qualification with the practice. Patient acquisition requires a later, authorized match.
+
+Once tracking passes, test one landing-page variant for comparable nonbrand traffic under stable targeting. Use confirmed consultations per eligible landing session as the primary outcome, and monitor costs, qualified-lead share and form errors. Predefine the duration and minimum worthwhile effect. If volumes are too low, run task tests and use a longer observation period. Campaign launches and performance lift remain unverified.
+
+[See the paid-search evidence audit](../ads-evidence.qmd)

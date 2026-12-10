@@ -1,27 +1,23 @@
 ---
-title: "BigQuery Learning Notes"
-description: "Cloud-query coursework with attention to structure, interpretation, and communication."
-date: 2026-10-25
-categories: ["BigQuery","Data"]
+title: From GA4 Events to an Analytics Mart
+description: Session modeling, BigQuery KPI views, reconciliation, and a Looker Studio dashboard prototype.
+date: 2026-12-10
+categories: ["BigQuery", "Looker Studio"]
 ---
 
-[COURSEWORK / PROJECT SUMMARY]{.eyebrow}
+**Graduate team coursework · Historical public demonstration data**
 
-## The question
+The management question was how to monitor acquisition and behavior in one report while keeping user, session, and event measures interpretable. The team's analytics mart defined reusable session, daily KPI and ordered funnel views on the public Google Merchandise Store sample. I contributed the dashboard refinement and checked the result tables, filter behavior and visual labels against the source views.
 
-How can cloud-query work be organized so another reader can follow it?
+| Layer | Grain | What it supports |
+|---|---|---|
+| Event export | One GA4 event row | Typed parameter extraction and event QA |
+| Session view | One eligible composite session key | Device, landing page, activity and purchase outcomes |
+| Daily KPI view | One day at the chart's specified grain | Trend checks and reconciliation |
+| Demo funnel view | One ordered stage across the window | A user-level sequence with a separate reporting scope |
 
-## Approach
+The dashboard groups trend and driver views around observed sessions, purchasing sessions, session purchase rate, device, acquisition and landing pages. Its fixed historical funnel tracks pseudonymous users across the observation window and can span sessions. The new [portfolio analysis](../ecommerce-funnel.qmd) requires the sequence to occur entirely within a session.
 
-BigQuery coursework extends SQL learning into a cloud analytics environment. Quarto reporting provides a place to explain the question, query approach, and interpretation.
+The project uses obfuscated public sample records. I reuse the session model and compare report counts with source views before publishing new results. Read the [dashboard case study](dashboard-reporting.qmd) for how those views became management reports.
 
-## What this work demonstrates
-
-A query result needs context: what was counted, which data were selected, and what the result can support. These are learning notes, not a claim of client performance or production engineering.
-
-## Explore
-
-[Browse the SQL and BigQuery coursework repository](https://github.com/hanamai111/ibm-6500-sql-learning-portfolio).
-
-[Back to selected work](../listings.qmd)
-
+[Analytics Mart methods](https://hanamai111.github.io/ga4-5-analytics-mart-v1/)

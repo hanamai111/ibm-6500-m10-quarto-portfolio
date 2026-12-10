@@ -1,4 +1,5 @@
 ---
+description: "An archived Quarto design exercise on typography, SCSS variables and accessible portfolio styling."
 title: "Design that helps readers"
 subtitle: "Extending a Quarto website with CSS and SCSS"
 ---

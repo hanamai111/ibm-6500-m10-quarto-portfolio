@@ -65,3 +65,29 @@ table { font-size: .94rem; }
 
 
 .portrait { aspect-ratio: 4 / 5; object-fit: cover; object-position: center; }
+
+.portfolio-card { min-width: 0; }
+.portfolio-card :is(a, code) { overflow-wrap: anywhere; }
+.table-responsive { margin-block: 1rem; }
+.table-responsive:focus-visible { outline: 3px solid #a35618; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}
+
+@media (max-width: 760px) {
+  #quarto-document-content { min-width: 0; }
+  #quarto-document-content :is(p, li, td) > code {
+    overflow-wrap: anywhere;
+    white-space: normal;
+  }
+  #quarto-document-content .table-responsive {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+  #quarto-document-content table {
+    width: 100%;
+    table-layout: fixed;
+    overflow-wrap: anywhere;
+  }
+  #quarto-document-content .table-responsive table { min-width: 30rem; }
+}

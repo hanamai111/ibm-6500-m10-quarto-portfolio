@@ -1,27 +1,21 @@
 ---
-title: "GA4 Analytics Blueprint"
-description: "Measurement planning that connects business questions to observable evidence."
-date: 2026-10-25
-categories: ["GA4","Marketing"]
+title: GA4 Measurement and Tracking QA
+description: KPI mapping, GA4 event design, tag checks, and measurement limitations for consultation journeys.
+date: 2026-12-10
+categories: ["GA4","Measurement"]
 ---
 
-[COURSEWORK / PROJECT SUMMARY]{.eyebrow}
+**Graduate team coursework · Blueprint and QA design**
 
-## The question
+I coordinated the blueprint's Quarto integration and final review. Teammates contributed the event map, KPI tree and validation checklist. Our business question was what a practice should track before interpreting the path from an interested visitor to a qualified consultation lead.
 
-What should a measurement plan establish before a team interprets outcomes?
+| Objective | Signal | QA test | Interpretation |
+|---|---|---|---|
+| Find relevant treatment information | GA4 page view by service path | Compare visible URL, stream and DebugView event | Page reach |
+| Start a consultation inquiry | Button or phone link interaction | Trigger once per click in Tag Assistant and check parameters | Intent signal |
+| Confirm receipt | Application-confirmed form event | Check a permitted test from submit through successful receipt | Interim inquiry evidence |
+| Count qualified consultations | Deduplicated, eligible intake record | Reconcile authorized records and apply eligibility | Business outcome |
 
-## Approach
+A container or tag firing by itself cannot establish correct downstream reporting. Check the destination stream, controlled trigger, event name, parameters and volume after processing. Use only test data for QA, with no personal values in URLs or event payloads. The tracking QA retest found processed page data, but a fresh Tag Assistant debug connection could not be established. The appointment navigation could not be tested end to end, so event parameters and duplicate firing remained unverified. The final course project reviewed a newer GA4 property. End-to-end linkage to intake and qualified inquiries remained unverified.
 
-The analytics blueprint organizes measurement questions, evidence needs, and interpretation boundaries for the PhD Orthodontics project. It is a planning contribution within coursework.
-
-## What this work demonstrates
-
-A blueprint proposes how to measure; it does not prove that events fire correctly or that qualified leads have been recorded. The client GA4 property/tag mismatch requires correction and validation before trustworthy prospective measurement.
-
-## Explore
-
-[View the blueprint source repository](https://github.com/hanamai111/ga4-analytics-blueprint-phd-orthodontics).
-
-[Back to selected work](../listings.qmd)
-
+[Blueprint source](https://github.com/hanamai111/ga4-analytics-blueprint-phd-orthodontics) · [Related data-readiness work](data-readiness.qmd)

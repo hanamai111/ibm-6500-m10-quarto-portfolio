@@ -1,21 +1,29 @@
-# Han Mai — IBM 6500 M10 Quarto Portfolio
+# Han Mai | Digital Marketing & Analytics Portfolio
 
-A separate Quarto Website project for M10: Sharing Outputs with the Audience.
+[Visit the portfolio](https://hanamai111.github.io/ibm-6500-m10-quarto-portfolio/)
 
-## Local use
+This Quarto website continues the original IBM 6500 M10 portfolio. The original coursework pages remain available in the archive. The main navigation groups digital marketing cases, analytics work, the traffic report, the RevealJS briefing and the resume.
 
-Open the RStudio project and run `quarto render`. Preview with `quarto preview --no-browser`. The website renders to `docs/`.
+## Build and publish
 
-Main pages: Home, CEP Dashboard, CSS / SCSS, and Listings. Five summaries in `projects/` populate the native Quarto listing. The dashboard has its own dashboard format and shares `styles.scss`.
+Install Quarto and R. The post-render script adds canonical URLs and preserves the GitHub Pages marker. Run from the repository root:
 
-## Evidence and privacy
+```sh
+Rscript analysis/ecommerce/reproduce.R
+quarto render
+quarto preview --no-browser
+```
 
-The CEP dashboard summarizes a dated planning snapshot and high-level project scope. It contains no client performance dataset, personal records, credentials, account identifiers, or restricted source links. Survey responses are not claimed. Coursework summaries are not client outcome evidence.
+The base-R figure uses Quartz on macOS and the Cairo PNG device elsewhere. The repository retains the generated image so a standard Quarto render can also run independently of R. GitHub Pages serves the existing `main /docs` location. Commit the source and output together. Keep `docs/.nojekyll` and the Search Console verification resource in the build.
 
+## Analytics resources
 
-## Publication after local approval
+- `analysis/ecommerce/ordered-funnel.sql` is the executed BigQuery GoogleSQL. Run in the US location using the public GA4 ecommerce sample. Export only the aggregate data to `analysis/ecommerce/results.csv`.
+- `analysis/ecommerce/validate-totals.sql` independently checks the four stage totals with reverse timestamp matching.
+- `analysis/ecommerce/codebook.csv` covers the session key, stage logic, counts and denominators.
+- `analysis/ecommerce/reproduce.R` validates the funnel and rebuilds its PNG. It requires no R packages.
+- `ecommerce-slides.qmd` and `ecommerce-slides.scss` define the RevealJS deck.
+- `analysis/traffic/event-dictionary.csv` and `analysis/traffic/summarize.R` document the portfolio traffic reporting workflow. Use a verified portfolio stream and authorized aggregate input.
+- `resume.qmd` and `assets/han-mai-resume.pdf` are the HTML resume source and downloadable, text-selectable PDF.
 
-Follow the Canvas supplemental website method: render the entire website to `docs/`, review all files, commit/push source and rendered files, then serve GitHub Pages from main /docs. Do not use a standalone report publishing command that replaces other pages.
-
-A separate concise submission QMD/HTML with the two verified public links is prepared after publication. Canvas submission is manual.
-
+The historical sample is independent of personal portfolio traffic and client analytics. Project pages identify their evidence and limits. The suggested CCIDM Quarto portfolio template and instructor workshop informed the site organization without replacing the repository's existing theme.

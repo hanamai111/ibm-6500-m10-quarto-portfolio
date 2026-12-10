@@ -1,0 +1,20 @@
+---
+title: Data Quality and Analytics Readiness
+description: A source audit covering authorized access, schema checks, event definitions and readiness to interpret outcomes.
+---
+
+**Graduate consulting coursework · Source and readiness audit**
+
+The management question was which evidence could be used immediately and what still needed approval, a data export or better measurement. I contributed the paid-media evidence audit and used a source inventory to connect each report to a suitable KPI and level of interpretation.
+
+| Source | Readiness check | Decision |
+|---|---|---|
+| Website GA4 | Correct property, period and destination stream | Summarize observed site activity within verified coverage |
+| Historical Ads reports | Comparable dates, action names, currency and attribution | Use as context for campaign activity |
+| Consultation intake | Authorized matching, duplicates and qualification rules | Use only after verification and approval |
+| Survey plan | Eligibility, instrument logic, review and data authorization | Prepare field and codebook rules before analysis |
+| Public GA4 sample | Table dates, schema, record grain and reproducible aggregates | Demonstrate technical workflow in a separate context |
+
+The production and demonstration pipelines answer different questions. The readiness audit records missing joins and unresolved permissions explicitly so reporting does not imply that those dependencies were satisfied.
+
+[Data-preparation coursework](https://hanamai111.github.io/cep11-data-preparation-phd-orthodontics/) · [Ordered public-data funnel](../ecommerce-funnel.qmd)

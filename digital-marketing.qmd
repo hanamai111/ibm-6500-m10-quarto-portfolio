@@ -1,0 +1,26 @@
+---
+title: Digital Marketing
+description: Four case studies in channel strategy, search visibility, audience content, and paid search.
+toc: false
+---
+
+These projects show how I turn an audience need into a campaign decision, then define the evidence needed to evaluate it.
+
+:::: {.feature-grid}
+::: {.portfolio-card}
+### [Orthodontic digital strategy](projects/cep.qmd)
+Graduate team consulting. Map the path from search to consultation and define useful signals along the way.
+:::
+::: {.portfolio-card}
+### [Search visibility and landing pages](projects/digital/search-visibility.qmd)
+Independent public-page review and prioritization for an appointment-led business.
+:::
+::: {.portfolio-card}
+### [Audience content and lead generation](projects/digital/content-strategy.qmd)
+Original campaign concept for prospective graduate students comparing programs.
+:::
+::: {.portfolio-card}
+### [Paid-search campaign strategy](projects/digital/paid-search.qmd)
+Anonymized planning brief with ad concepts, landing-page alignment, and an experiment.
+:::
+::::

@@ -2,9 +2,13 @@
   {
     "listing": "/listings.html",
     "items": [
+      "/projects/statistical-modeling.html",
+      "/projects/data-readiness.html",
       "/projects/bigquery.html",
       "/projects/blueprint.html",
+      "/projects/dashboard-reporting.html",
       "/projects/cep.html",
+      "/projects/ads-evidence.html",
       "/projects/sql.html",
       "/projects/survey.html"
     ]

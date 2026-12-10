@@ -1,0 +1,11 @@
+signal,event_or_metric,trigger_or_definition,parameters_or_dimensions,validation,interpretation
+Page reach,page_view,A page loads with the destination tag firing once,page_location / page_title,Pending verified portfolio stream,Views are event occurrences
+Acquisition,session_start,GA4 starts a session,session source / medium / channel group,Pending verified portfolio stream,Use session-scoped dimensions for session metrics
+Engagement,engaged sessions,GA4 marks a session engaged under property rules,engagement rate = engaged sessions / sessions,Pending verified portfolio stream,Confirm the active property threshold and date range
+Landing page,landing page,First page in a session,landing page + query string,Pending verified portfolio stream,Filter portfolio path and normalize only approved campaign parameters
+Device,device category,GA4 categorizes observed device,desktop / mobile / tablet,Pending verified portfolio stream,Compare session rates within each device
+Project interaction,project_open,Deliberate click on an internal project card,project_slug / link_position,Proposed and untested,Count events or sessions with an event and label which
+Resume page,resume_open,Deliberate click on an internal Resume link,link_position,Proposed and untested,A page view can include direct entries that did not click the link
+Resume PDF,file_download,Enhanced Measurement detects a supported download link,file_name / file_extension,Pending enhanced-measurement check,A click signals interest without proving download completion
+Outbound,click,Enhanced Measurement detects a link leaving the site,link_domain,Pending enhanced-measurement check,Exclude internal links and never forward contact information
+Search discovery,impressions and clicks,Search Console reports Google Search results,page / device / dates,Pending Search Console ownership check,Use clicks divided by impressions for search CTR

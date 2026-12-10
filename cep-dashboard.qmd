@@ -1,5 +1,6 @@
 ---
-title: "PhD Orthodontics · CEP"
+title: "Orthodontic Consulting · Scope Dashboard"
+description: "Archived graduate consulting dashboard with project objectives and scope."
 author: "Han Mai | Group 6"
 format:
   dashboard:
@@ -27,19 +28,19 @@ Analytics objectives
 ::: {.valuebox icon="geo-alt" color="light"}
 Primary market
 
-San Gabriel
+Existing service area
 :::
 
 ::: {.valuebox icon="map" color="light"}
 Future planning market
 
-Chino Hills
+A second market
 :::
 
 ## Project focus {.flow}
 
 ::: {.card fill="false" title="The decision this project supports"}
-How can PhD Orthodontics improve digital visibility and the path toward consultation inquiries? The project connects website experience, SEO, content, paid media, and consumer research. Chino Hills is a proposed expansion context; this dashboard makes no claim of operating performance there.
+How can an independent orthodontic practice improve digital visibility and the path toward consultation inquiries? The project connects website experience, SEO, content, paid media, and consumer research. A second market is a proposed expansion context; this dashboard makes no claim of operating performance there.
 
 **Phase represented:** research design and baseline preparation. Findings and recommendations require validated evidence.
 :::
@@ -69,7 +70,7 @@ Five objectives are project workstreams, not five completed analyses.
 | SEO / competitors | Benchmark public search and content evidence | Visibility does not establish patient acquisition |
 | Google Ads | Historical platform evidence; validation required | Calls and local actions are not verified patients |
 | Survey | Planned consumer-insights research | No collected responses are shown |
-| GA4 | Prospective measurement after correction and validation | Property/tag mismatch remains a measurement limitation |
+| GA4 | Website measurement with property and event checks | Inquiry linkage requires validation |
 
 This is a qualitative evidence inventory, not a completion score or client KPI table.
 :::
@@ -79,8 +80,7 @@ This is a qualitative evidence inventory, not a completion score or client KPI t
 ::: {.card fill="false" title="Design and source notes"}
 The first row answers “what is the scope?”; the tables then connect each objective to a decision and an evidence boundary. A scrolling layout lets tables retain readable text and stack on narrow screens. Value boxes emphasize factual project descriptors; they do not display invented performance figures.
 
-**Source:** [Group 6 CEP report — October 16 planning snapshot](https://sheilaaa0312.github.io/Group-6-PhD-Orthodontics/cep-group-6-report.html#analytics-objectives). Only high-level project context is summarized here. No exports, account identifiers, respondent records, or restricted source links are included.
+**Source:** Group 6 planning materials, October 2026. This archived dashboard summarizes scope without account details or client performance figures. See the [updated case study](projects/cep.qmd) for role, recommendations, and the final analytical scope.
 
 [Browse related coursework](listings.qmd) · [Return home](index.qmd)
 :::
-

@@ -1,0 +1,14 @@
+/*-- scss:defaults --*/
+$backgroundColor: #fbfcfd;
+$mainColor: #243448;
+$headingColor: #103d40;
+$linkColor: #11625f;
+$mainFont: "Aptos", "Segoe UI", Arial, sans-serif;
+$headingFont: "Aptos", "Segoe UI", Arial, sans-serif;
+/*-- scss:rules --*/
+.reveal h2 { letter-spacing: -.035em; }
+.reveal .metric { color: #11625f; font-size: 2.2em; font-weight: 700; line-height: 1.1; margin: .4em 0; }
+.reveal .source-note { font-size: .58em; color: #46586b; }
+.reveal table { font-size: .76em; }
+.reveal .slide-number { font-weight: 700; }
+.reveal a:focus-visible { outline: 3px solid #a35618; outline-offset: 4px; }

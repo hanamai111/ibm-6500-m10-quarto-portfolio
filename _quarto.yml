@@ -1,33 +1,58 @@
 project:
   type: website
   output-dir: docs
+  post-render: Rscript scripts/publication-metadata.R
+  resources:
+    - analysis/ecommerce/*
+    - analysis/traffic/*
+    - assets/han-mai-resume.pdf
+    - google44fca743f34fb605.html
   render:
     - index.qmd
     - cep-dashboard.qmd
     - scss.qmd
     - listings.qmd
     - projects/*.qmd
+    - projects/digital/*.qmd
+    - digital-marketing.qmd
+    - marketing-analytics.qmd
+    - website-traffic.qmd
+    - ecommerce-funnel.qmd
+    - ecommerce-slides.qmd
+    - resume.qmd
 website:
   title: "Han Mai"
   description: "Marketing analytics, customer insights, and clear data communication."
+  site-url: https://hanamai111.github.io/ibm-6500-m10-quarto-portfolio/
+  open-graph:
+    image: assets/han-mai-headshot.jpeg
+  favicon: assets/favicon.svg
   navbar:
     background: light
     left:
       - href: index.qmd
         text: Home
-      - href: cep-dashboard.qmd
-        text: CEP Dashboard
-      - href: scss.qmd
-        text: CSS / SCSS
-      - href: listings.qmd
-        text: Listings
+      - href: digital-marketing.qmd
+        text: Digital Marketing
+      - text: Marketing Analytics
+        menu:
+          - href: marketing-analytics.qmd
+            text: Analytics Projects
+          - href: website-traffic.qmd
+            text: Website Traffic Analytics
+          - href: ecommerce-funnel.qmd
+            text: E-commerce Funnel Report
+          - href: ecommerce-slides.qmd
+            text: RevealJS Presentation
+      - href: resume.qmd
+        text: Resume
     right:
       - icon: github
         href: https://github.com/hanamai111
         aria-label: Han Mai on GitHub
   page-footer:
     left: "Han Mai · Marketing Analytics & Customer Insights"
-    right: "Built with Quarto · IBM 6500 M10"
+    right: "[GitHub source](https://github.com/hanamai111/ibm-6500-m10-quarto-portfolio) · [Coursework archive](https://hanamai111.github.io/ibm-6500-m10-quarto-portfolio/listings.html)"
 format:
   html:
     theme: [cosmo, styles.scss]

@@ -1,27 +1,23 @@
 ---
-title: "Survey & Customer Insights"
-description: "Questionnaire design that turns research questions into planned measures."
-date: 2026-10-25
+title: Survey Design and Customer Insights
+description: An example questionnaire, construct definitions and analysis plan for prospective service decisions.
+date: 2026-12-10
 categories: ["Qualtrics","Research"]
 ---
 
-[COURSEWORK / PROJECT SUMMARY]{.eyebrow}
+**Graduate team survey planning · Original public sample items**
 
-## The question
+The study asks which information people need to judge whether a service provider fits their needs. Our team developed a draft questionnaire and proposed Qualtrics logic. I apply that workflow below with original educational examples. The public sample contains no respondent records.
 
-How can audience perceptions be translated into clear survey questions?
+| Construct | Example item | Coding |
+|---|---|---|
+| Process clarity | “I understand what happens at an initial consultation.” | 1 strongly disagree through 5 strongly agree |
+| Information confidence | “I can find enough information to compare providers.” | Same 1–5 agreement scale |
+| Next-step intention | “How likely are you to contact a provider in the next three months?” | 1 very unlikely through 5 very likely |
+| Information need | “Which detail would help you decide whether to book?” | Categorical options plus a coded other response |
 
-## Approach
+Explain the study purpose and obtain consent before eligibility screening. Route ineligible respondents to exit. Keep missing, skipped by logic and prefer-not-to-answer codes distinct. Check question wording, response options and mobile flow through cognitive pretesting. For multi-item constructs, evaluate reliability alongside construct validity and factor structure before creating scores. Report descriptive distributions and cross-tabulations only for authorized data and adequate cell sizes.
 
-Coursework and CEP preparation connect constructs, measurement choices, questionnaire wording, and survey logic. Qualtrics supports the draft questionnaire workflow.
+The sample is an instrument and analysis plan. Recruitment authorization and respondent eligibility were unresolved in the course work, so this page reports no survey findings.
 
-## What this work demonstrates
-
-The CEP questionnaire is an unpublished draft pending review, privacy wording, stimulus decisions, and pretesting. No responses or research findings are presented. A planned study should not be described as completed evidence.
-
-## Explore
-
-[Explore the project’s evidence map](../cep-dashboard.qmd).
-
-[Back to selected work](../listings.qmd)
-
+[Back to Marketing Analytics](../marketing-analytics.qmd)

@@ -1,0 +1,21 @@
+---
+title: Paid-Search Performance and Evidence Audit
+description: A reporting guide on CTR, CPC, cost per platform action, and the evidence needed to validate qualified leads.
+---
+
+**Graduate team consulting · Individual AO4 contribution**
+
+I audited the relationship between historical Google Ads reporting fields and the practice's consultation objective. The management question was whether existing campaign data could support changes in spending or targeting.
+
+| Metric | Formula | What it supports |
+|---|---|---|
+| CTR | Clicks / impressions | Relevance and click response within the selected reporting scope |
+| Average CPC | Cost / clicks | Average cost of a recorded ad click |
+| Cost per reported action | Cost / reported actions | Cost relative to eligible platform actions and their configured definition |
+| Cost per qualified lead | In-scope cost / validated qualified leads | Efficiency after eligible inquiries are confirmed and qualified |
+
+A denominator of zero leaves the metric undefined. I would reconcile date ranges, currency, attribution windows and action definitions before comparing periods. Where action settings include different behaviors, calculate and interpret those actions separately. For example, a directions request and a confirmed form submission have different meanings.
+
+Historical platform reporting had activity, but the linkage to received inquiries was unverified. GA4 was the primary secondary evidence source, with historical Ads as context. Without approved, deduplicated intake records, I would report platform action metrics with their scope and leave lead cost and patient acquisition unestimated.
+
+[Read the campaign decision brief](digital/paid-search.qmd)

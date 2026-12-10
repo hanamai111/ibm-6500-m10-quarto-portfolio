@@ -1,27 +1,35 @@
 ---
-title: "PhD Orthodontics CEP"
-description: "A team project connecting digital marketing questions with evidence and measurement."
-date: 2026-10-25
-categories: ["Marketing","Research"]
+title: Orthodontic Digital Marketing Strategy
+description: A graduate consulting case study on search visibility, web experience and consultation measurement.
+date: 2026-12-10
+categories: ["Marketing", "Consulting"]
 ---
 
-[COURSEWORK / PROJECT SUMMARY]{.eyebrow}
+**Graduate team consulting · Anonymized case**
 
-## The question
+## Business problem
 
-What evidence can guide a more useful digital path toward consultation inquiries?
+An independent orthodontic practice wanted to reach families and adults in its operating market and improve the path from online research to a consultation. The team studied website experience, search, content, paid media and consumer insights. Expansion-market work was future planning.
 
-## Approach
+## My contribution
 
-Group 6’s Culminating Experience Project covers website/UX, SEO, content, Google Ads, and consumer insights. Han’s contribution focuses on Google Ads measurement and analysis planning.
+I led the Google Ads analytics objective within the team. I audited historical campaign fields, checked what platform actions meant, and proposed how to reconcile campaign and site signals with consultation records. Teammates led website experience, organic search, content and survey work. GA4 was the primary secondary data source for the final proposal. Historical Ads reporting supplemented it.
 
-## What this work demonstrates
+## Journey and channel priorities
 
-San Gabriel is the primary market; Chino Hills is a future planning context. Platform actions require validation before interpretation as qualified inquiries, appointments, or patients. This summary contains no performance figures or private exports.
+::: {.table-responsive tabindex="0" role="region" aria-label="Customer journey and priorities"}
+| Journey | Visitor question | Channel and next step | Evidence needed |
+|---|---|---|---|
+| Discover | Who offers the treatment near me? | Local search → relevant service page | Search landing sessions by market |
+| Evaluate | Is this suitable and practical for me? | Treatment page → first-visit information | Navigation and content engagement |
+| Inquire | How do I schedule an initial consultation? | Consultation page → clear phone/form options | Verified receipt of a consultation inquiry |
+| Qualify | Is the request suitable for the practice? | Staff intake → documented qualification | Authorized deduplicated intake records |
+:::
 
-## Explore
+First validate the inquiry path. Then improve discoverability for service-intent searches, and use paid search to test demand only once outcomes can be verified. Confirmed inquiries can serve as an interim outcome. Qualified consultation leads require documented eligibility criteria and an authorized match to intake.
 
-[Open the public-safe CEP dashboard](../cep-dashboard.qmd).
+## Evidence limits
 
-[Back to selected work](../listings.qmd)
+Historical ad reports contain platform actions. The team could not validate those actions as consultations, bookings, or new patients. These proposals were presented for review. Implementation and business lift were outside the evidence available for this case.
 
+[Paid-search decisions](digital/paid-search.qmd) · [Measurement evidence audit](ads-evidence.qmd)

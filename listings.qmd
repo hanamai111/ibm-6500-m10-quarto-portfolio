@@ -1,4 +1,5 @@
 ---
+description: "A filterable archive of Han Mai’s Quarto project and coursework summaries."
 title: "Selected work"
 subtitle: "Find projects by the questions and skills that matter to you"
 toc: false
@@ -15,9 +16,9 @@ listing:
   date-format: "MMM YYYY"
 ---
 
-A listing gives visitors a quick way to browse projects by topic and identify relevant work. Use the categories or text filter to narrow this collection. Each card opens a short project summary explaining the question, methods, and limits of the evidence.
+Use the categories or text filter to browse the coursework archive.
 
-These entries describe coursework and an ongoing team project. Dates below refer to preparation of these portfolio summaries, not completion of the underlying projects.
+Dates refer to preparation of the summaries. Explore the [scope dashboard](cep-dashboard.qmd) or [SCSS practice page](scss.qmd).
 
 ::: {#portfolio}
 :::

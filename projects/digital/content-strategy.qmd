@@ -1,0 +1,37 @@
+---
+title: Audience-Focused Content and Lead Generation
+description: A graduate-program recruitment concept with audience questions, original creative briefs, and a four-week measurement plan.
+---
+
+**Independent portfolio concept · Planned campaign**
+
+## Problem and audience
+
+Prospective digital marketing graduate students need to decide whether the program matches their goals and whether the application process fits their schedule. I developed this concept using lessons from supporting graduate-program events and communications. The deliverables below are original portfolio samples and contain no internal campaign materials.
+
+| Stage | Audience question | Content pillar | Primary action |
+|---|---|---|---|
+| Discover | What kinds of work can this program prepare me for? | Career and curriculum fit | View sample project topics |
+| Consider | How do classes connect to applied work? | Learning through projects | Explore a student project example |
+| Decide | What should I do before applying? | Process and practical details | Register for an official information session |
+| Follow up | I missed the event. What can I review? | Access and readiness | Read the recap and application checklist |
+
+## Samples
+
+- **Carousel concept, “What marketing analysts actually measure.”** Open with a decision about campaign traffic. Show three steps: define the question, choose a metric, and explain one uncertainty. Invite readers to see a sample project.
+- **Email concept, “Five questions to bring to an information session.”** Cover course formats, project expectations, technical preparation, career support and application timing. Give one registration button and a non-registration route to official program information.
+
+**Landing-page outline:** career fit → project examples → session agenda and logistics → registration action → application FAQ. Use approved program links and remove outdated session details promptly.
+
+## Four-week planning cycle
+
+| Week | Deliverable | Distribution | Review |
+|---|---|---|---|
+| 1 | Career-fit carousel and landing page | Organic social, program site | Landing sessions and resource clicks |
+| 2 | Student project walkthrough | Social and email | Engagement with the project example |
+| 3 | Session agenda and reminder | Permission-based email | Unique click rate and confirmed registrations |
+| 4 | Recap and next steps | Program site and email | Recap visits and clicks to official resources |
+
+Use consistent campaign parameters, capture a confirmed registration only after receipt and use authorized attendance totals to assess registration-to-attendance progression. Never send participant information through analytics. Compare comparable sends and track unsubscribes as a guardrail. This concept has no observed campaign results.
+
+[Back to Digital Marketing](../../digital-marketing.qmd)

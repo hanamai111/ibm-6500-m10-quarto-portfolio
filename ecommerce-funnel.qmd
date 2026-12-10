@@ -1,0 +1,69 @@
+---
+title: "From Product Views to Purchases"
+subtitle: "Diagnosing an e-commerce funnel with GA4 and BigQuery"
+description: "An ordered same-session e-commerce funnel using the public Google Merchandise Store sample, with R validation, device comparisons and reproducible SQL."
+execute:
+  echo: false
+---
+
+## Executive summary
+
+Of **77,020** sessions with a product view, **2,778** completed the four steps in order (**3.61%**). The largest observed loss occurred before the first cart addition. **62,640** product-view sessions failed to record a qualifying cart addition (**81.33%**). Before increasing acquisition spend, investigate product-page friction and audit the sequence of the tracking events.
+
+[Open the presentation](ecommerce-slides.qmd){.btn .btn-primary}
+[Download the codebook](analysis/ecommerce/codebook.csv){.btn .btn-outline-primary}
+
+## Business question and audience
+
+This individual analysis is for an e-commerce marketing manager or UX team deciding where to investigate the buying journey. It asks which steps lose the most eligible sessions, how outcomes differ by device, and what a follow-up test should measure.
+
+## Data and methodology
+
+The [Google Merchandise Store public sample](https://developers.google.com/analytics/bigquery/web-ecommerce-demo-dataset) contains historical, obfuscated GA4 events. I queried all 92 daily suffixes from **November 1, 2020 through January 31, 2021**, inclusive, within the source's export-day boundaries. This is a historical teaching dataset.
+
+The session key pairs `user_pseudo_id` with the one distinct positive integer `ga_session_id`. Each valid session with a `view_item` qualifies once. The query chooses the earliest product view, then the earliest cart, checkout and purchase whose timestamps are each strictly greater than the preceding stage. Sessions can span export days within the window. Stages can concern different products. Equal timestamps do not establish sequence. The device label comes from the first product view, with alphabetical ordering resolving tied device labels and blank categories grouped as unknown.
+
+## Ordered progression
+
+![Horizontal bar chart showing 77,020 product-view sessions, 14,380 cart sessions, 5,187 checkout sessions, and 2,778 purchase sessions.](analysis/ecommerce/funnel.png){fig-alt="Ordered funnel counts: 77,020 product views, 14,380 cart additions, 5,187 checkouts, and 2,778 purchases."}
+
+::: {.table-responsive tabindex="0" role="region" aria-label="Funnel stage counts and rates"}
+| Stage | Sessions | From prior stage | From product view | Sessions lost | Drop-off |
+|---|---:|---:|---:|---:|---:|
+| Product view | 77,020 | — | 100.00% | — | — |
+| Cart | 14,380 | 18.67% | 18.67% | 62,640 | 81.33% |
+| Checkout | 5,187 | 36.07% | 6.73% | 9,193 | 63.93% |
+| Purchase | 2,778 | 53.56% | 3.61% | 2,409 | 46.44% |
+:::
+
+The step rate uses sessions reaching the immediately preceding stage as its denominator. The cumulative rate always uses the 77,020 eligible product-view sessions.
+
+## Device comparison
+
+::: {.table-responsive tabindex="0" role="region" aria-label="Funnel results by device"}
+| Device | Product view | Cart | Checkout | Purchase | View → cart | Cart → checkout | Checkout → purchase | Purchase / view |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Desktop | 44,819 | 8,303 | 2,975 | 1,567 | 18.53% | 35.83% | 52.67% | 3.50% |
+| Mobile | 30,501 | 5,773 | 2,101 | 1,150 | 18.93% | 36.39% | 54.74% | 3.77% |
+| Tablet | 1,700 | 304 | 111 | 61 | 17.88% | 36.51% | 54.95% | 3.59% |
+:::
+
+Mobile completion exceeded desktop by about **0.27 percentage points**. Segment mix and repeat visitors can explain descriptive differences. The tablet sample is much smaller. All three devices show their largest observed drop between the product view and cart stages.
+
+## Validation and limits
+
+The four stage events yielded **489,060** source rows. Key checks excluded zero rows, and the distinct valid projection retained 489,060 rows. The data include **25,101** session-timestamp groups with more than one stage name, so timestamp ties can affect progression. Across all sessions, the data contain **5,692 purchase events** and **4,848 sessions with a valid purchase event**. **906 purchase rows** had an unusable transaction ID. The remaining rows covered **4,451 distinct usable transaction IDs**. The ordered metric counts **2,778 sessions**. These quantities answer different questions.
+
+A [second BigQuery query](analysis/ecommerce/validate-totals.sql) reproduced all four headline counts by matching the latest permissible events in reverse order. The R checks confirm monotone stage counts, exact reconciliation of device subtotals, and valid relative magnitudes for purchases. The observation window can truncate sessions at either boundary. Obfuscation, event completeness and cross-device identity limit interpretation. The results do not establish causes of abandonment or current store performance.
+
+## What to investigate next
+
+1. **Validate instrumentation first.** Recreate product view, add-to-cart, checkout and purchase journeys across devices. Confirm timestamp sequencing, product IDs and transaction IDs. Compare the strict result with a documented sensitivity check that can use reliable event ordering metadata where available.
+2. **Inspect the highest-volume loss.** Review product pages for variant selection, stock messaging, delivery information and visibility of the cart button. Observe users attempting those tasks before selecting a design change.
+3. **Test one change.** Randomize a clearer product-page purchase action at visitor level. Use ordered cart progression as the primary response and purchase completion, errors and page speed as guardrails. Set a minimum detectable effect and observation period in advance.
+
+## Reproduce
+
+1. Run [ordered-funnel.sql](analysis/ecommerce/ordered-funnel.sql) as GoogleSQL in the US location with a project that can query the public dataset. BigQuery Sandbox estimated a scan of about 1 GB for the executed query.
+2. Save the aggregate output as `analysis/ecommerce/results.csv`. Compare with the [checked-in result](analysis/ecommerce/results.csv), transcribed from the BigQuery result on December 10, 2026. For field definitions and denominators, use the [codebook](analysis/ecommerce/codebook.csv).
+3. Run `Rscript analysis/ecommerce/reproduce.R` from the repository root. The [R script](analysis/ecommerce/reproduce.R) validates totals and regenerates the chart. Render with `quarto render`.

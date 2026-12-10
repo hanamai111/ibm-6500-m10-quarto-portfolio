@@ -6,10 +6,10 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="dcterms.date" content="2026-10-25">
-<meta name="description" content="Cloud-query coursework with attention to structure, interpretation, and communication.">
+<meta name="dcterms.date" content="2026-12-10">
+<meta name="description" content="Session modeling, BigQuery KPI views, reconciliation, and a Looker Studio dashboard prototype.">
 
-<title>BigQuery Learning Notes – Han Mai</title>
+<title>From GA4 Events to an Analytics Mart – Han Mai</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -35,6 +35,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
+<link href="../assets/favicon.svg" rel="icon" type="image/svg+xml">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
@@ -44,7 +45,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-39aa322f392e66df6139e4dade48867c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-4820dc7d726124018da3294651dd943d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -74,6 +75,12 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 
 
+<meta property="og:title" content="From GA4 Events to an Analytics Mart – Han Mai">
+<meta property="og:description" content="Session modeling, BigQuery KPI views, reconciliation, and a Looker Studio dashboard prototype.">
+<meta property="og:image" content="https://hanamai111.github.io/ibm-6500-m10-quarto-portfolio/projects/assets/han-mai-headshot.jpeg">
+<meta property="og:site_name" content="Han Mai">
+<link rel="canonical" href="https://hanamai111.github.io/ibm-6500-m10-quarto-portfolio/projects/bigquery.html">
+<meta property="og:url" content="https://hanamai111.github.io/ibm-6500-m10-quarto-portfolio/projects/bigquery.html">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -98,16 +105,35 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../cep-dashboard.html"> 
-<span class="menu-text">CEP Dashboard</span></a>
+    <a class="nav-link" href="../digital-marketing.html"> 
+<span class="menu-text">Digital Marketing</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../scss.html"> 
-<span class="menu-text">CSS / SCSS</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-marketing-analytics" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Marketing Analytics</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-marketing-analytics">    
+        <li>
+    <a class="dropdown-item" href="../marketing-analytics.html">
+ <span class="dropdown-text">Analytics Projects</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="../website-traffic.html">
+ <span class="dropdown-text">Website Traffic Analytics</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../ecommerce-funnel.html">
+ <span class="dropdown-text">E-commerce Funnel Report</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../ecommerce-slides.html">
+ <span class="dropdown-text">RevealJS Presentation</span></a>
+  </li>  
+    </ul>
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../listings.html"> 
-<span class="menu-text">Listings</span></a>
+    <a class="nav-link" href="../resume.html"> 
+<span class="menu-text">Resume</span></a>
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
@@ -127,33 +153,24 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#the-question" id="toc-the-question" class="nav-link active" data-scroll-target="#the-question">The question</a></li>
-  <li><a href="#approach" id="toc-approach" class="nav-link" data-scroll-target="#approach">Approach</a></li>
-  <li><a href="#what-this-work-demonstrates" id="toc-what-this-work-demonstrates" class="nav-link" data-scroll-target="#what-this-work-demonstrates">What this work demonstrates</a></li>
-  <li><a href="#explore" id="toc-explore" class="nav-link" data-scroll-target="#explore">Explore</a></li>
-  </ul>
-</nav>
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">BigQuery Learning Notes</h1>
+<h1 class="title">From GA4 Events to an Analytics Mart</h1>
   <div class="quarto-categories">
     <div class="quarto-category">BigQuery</div>
-    <div class="quarto-category">Data</div>
+    <div class="quarto-category">Looker Studio</div>
   </div>
   </div>
 
 <div>
   <div class="description">
-    Cloud-query coursework with attention to structure, interpretation, and communication.
+    Session modeling, BigQuery KPI views, reconciliation, and a Looker Studio dashboard prototype.
   </div>
 </div>
 
@@ -164,7 +181,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">October 25, 2026</p>
+      <p class="date">December 10, 2026</p>
     </div>
   </div>
   
@@ -176,26 +193,49 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p><span class="eyebrow">COURSEWORK / PROJECT SUMMARY</span></p>
-<section id="the-question" class="level2">
-<h2 class="anchored" data-anchor-id="the-question">The question</h2>
-<p>How can cloud-query work be organized so another reader can follow it?</p>
-</section>
-<section id="approach" class="level2">
-<h2 class="anchored" data-anchor-id="approach">Approach</h2>
-<p>BigQuery coursework extends SQL learning into a cloud analytics environment. Quarto reporting provides a place to explain the question, query approach, and interpretation.</p>
-</section>
-<section id="what-this-work-demonstrates" class="level2">
-<h2 class="anchored" data-anchor-id="what-this-work-demonstrates">What this work demonstrates</h2>
-<p>A query result needs context: what was counted, which data were selected, and what the result can support. These are learning notes, not a claim of client performance or production engineering.</p>
-</section>
-<section id="explore" class="level2">
-<h2 class="anchored" data-anchor-id="explore">Explore</h2>
-<p><a href="https://github.com/hanamai111/ibm-6500-sql-learning-portfolio">Browse the SQL and BigQuery coursework repository</a>.</p>
-<p><a href="../listings.html">Back to selected work</a></p>
+<p><strong>Graduate team coursework · Historical public demonstration data</strong></p>
+<p>The management question was how to monitor acquisition and behavior in one report while keeping user, session, and event measures interpretable. The team’s analytics mart defined reusable session, daily KPI and ordered funnel views on the public Google Merchandise Store sample. I contributed the dashboard refinement and checked the result tables, filter behavior and visual labels against the source views.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Layer</th>
+<th>Grain</th>
+<th>What it supports</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Event export</td>
+<td>One GA4 event row</td>
+<td>Typed parameter extraction and event QA</td>
+</tr>
+<tr class="even">
+<td>Session view</td>
+<td>One eligible composite session key</td>
+<td>Device, landing page, activity and purchase outcomes</td>
+</tr>
+<tr class="odd">
+<td>Daily KPI view</td>
+<td>One day at the chart’s specified grain</td>
+<td>Trend checks and reconciliation</td>
+</tr>
+<tr class="even">
+<td>Demo funnel view</td>
+<td>One ordered stage across the window</td>
+<td>A user-level sequence with a separate reporting scope</td>
+</tr>
+</tbody>
+</table>
+<p>The dashboard groups trend and driver views around observed sessions, purchasing sessions, session purchase rate, device, acquisition and landing pages. Its fixed historical funnel tracks pseudonymous users across the observation window and can span sessions. The new <a href="../ecommerce-funnel.html">portfolio analysis</a> requires the sequence to occur entirely within a session.</p>
+<p>The project uses obfuscated public sample records. I reuse the session model and compare report counts with source views before publishing new results. Read the <a href="../projects/dashboard-reporting.html">dashboard case study</a> for how those views became management reports.</p>
+<p><a href="https://hanamai111.github.io/ga4-5-analytics-mart-v1/">Analytics Mart methods</a></p>
 
 
-</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -271,7 +311,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/hanamai111\.github\.io\/ibm-6500-m10-quarto-portfolio\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -613,7 +653,7 @@ ul.task-list li input[type="checkbox"] {
       &nbsp;
     </div>
     <div class="nav-footer-right">
-<p>Built with Quarto · IBM 6500 M10</p>
+<p><a href="https://github.com/hanamai111/ibm-6500-m10-quarto-portfolio">GitHub source</a> · <a href="https://hanamai111.github.io/ibm-6500-m10-quarto-portfolio/listings.html">Coursework archive</a></p>
 </div>
   </div>
 </footer>

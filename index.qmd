@@ -1,6 +1,7 @@
 ---
 title: "Han Mai"
-subtitle: "Marketing analytics & customer insights"
+subtitle: "Digital marketing, measurement & customer insights"
+description: "Han Mai’s portfolio in performance marketing, customer research, Google Analytics, BigQuery, and reproducible analysis."
 toc: false
 page-layout: full
 ---
@@ -11,15 +12,16 @@ page-layout: full
 
 ## Turning marketing questions into clear, useful evidence {.hero-heading}
 
-I am pursuing an MS in Digital Marketing & Analytics at Cal Poly Pomona. My coursework connects marketing measurement, customer research, and reproducible reporting so audiences can understand what the evidence supports and what still needs to be tested.
+I’m Han Mai, an MS student in Digital Marketing & Analytics at Cal Poly Pomona. My background in hospitality marketing and campus communications taught me to start with what an audience needs. I now use campaign data, web analytics, and customer research to decide what to measure and what to test next.
 
 I am interested in marketing analytics and customer insights roles, helping teams ask better questions, evaluate digital activity, and communicate practical next steps.
 
-[Explore selected work](listings.qmd){.btn .btn-primary}
-[View the CEP dashboard](cep-dashboard.qmd){.btn .btn-outline-primary}
+[Explore Marketing Analytics](marketing-analytics.qmd){.btn .btn-primary}
+[Explore Digital Marketing](digital-marketing.qmd){.btn .btn-outline-primary}
+[View Resume](resume.qmd){.btn .btn-outline-primary}
 :::
 ::: {.portrait-panel}
-![Han Mai](assets/han-mai-headshot.jpeg){.portrait fig-cap=false}
+![Professional portrait of Han Mai](assets/han-mai-headshot.jpeg){.portrait fig-cap=false fig-alt="Professional portrait of Han Mai"}
 
 :::
 ::::
@@ -46,9 +48,24 @@ Qualtrics and survey research: constructs, questionnaire design, and connecting 
 **MS in Digital Marketing & Analytics — in progress**  
 California State Polytechnic University, Pomona
 
-As a Group 6 contributor on the PhD Orthodontics Culminating Experience Project, I work on Google Ads measurement and analysis planning. The project connects website experience, search visibility, content, paid media, and consumer insights.
+**Bachelor of Tourism & Hospitality Management**\
+RMIT University Vietnam
 
-## Find the work relevant to you
+My experience includes marketing coordination at Sofitel Saigon Plaza, community engagement for Cal Poly Pomona’s MSDM program, and email and website analysis during a micro-internship at Trauma Resource Institute. [View experience and professional links](resume.qmd).
 
-Browse the [project listing](listings.qmd) by topic, or visit the [CEP dashboard](cep-dashboard.qmd) for a compact view of the project’s scope and evidence boundaries. The [CSS / SCSS page](scss.qmd) explains the design choices that make this site readable and consistent.
+## Selected projects
 
+:::: {.feature-grid}
+::: {.portfolio-card}
+### [E-commerce funnel](ecommerce-funnel.qmd)
+Trace 77,020 product-view sessions through a strict four-stage funnel using BigQuery and R.
+:::
+::: {.portfolio-card}
+### [Paid-search decision brief](projects/digital/paid-search.qmd)
+Plan search campaigns around consultation intent and validate the actions used for optimization.
+:::
+::: {.portfolio-card}
+### [Applied statistical modeling](projects/statistical-modeling.qmd)
+Evaluate how weak measurement fit limits the conclusions a structural model can support.
+:::
+::::

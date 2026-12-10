@@ -1,0 +1,5 @@
+segment,views,carts,checkouts,purchases,observed_days,raw_stage_events,excluded_events,purchase_events,unusable_purchase_txn,distinct_purchase_txn,distinct_valid_stage_rows,purchasing_sessions,different_stages_at_same_time
+ALL,77020,14380,5187,2778,92,489060,0,5692,906,4451,489060,4848,25101
+desktop,44819,8303,2975,1567,92,489060,0,5692,906,4451,489060,4848,25101
+mobile,30501,5773,2101,1150,92,489060,0,5692,906,4451,489060,4848,25101
+tablet,1700,304,111,61,92,489060,0,5692,906,4451,489060,4848,25101

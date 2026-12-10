@@ -1,0 +1,18 @@
+---
+title: Applied Measurement and Structural Modeling
+description: Individual R analyses demonstrating CFA, SEM, sensitivity analysis, and judgment about weak measurement fit.
+---
+
+**Individual coursework · Case 31 teaching data · R and lavaan**
+
+The business question was whether the case's proposed constructs could support an interpretable structural model. I reproduced a two-factor, 12-indicator CFA, checked fit and loadings, then tested the planned structural specification and sensitivity alternatives.
+
+| Model | N | CFI | RMSEA | Interpretation |
+|---|---:|---:|---:|---|
+| Reproduced measurement model | 106 | .754 | .118 | Weak fit limits confidence in latent scores |
+| Baseline structural model | 103 | .764 | .103 | Interpret the paths cautiously given weak overall fit |
+| Reduced alternative, common sample | 103 | .920 | .099 | Fit improves on some measures, with imperfect absolute fit |
+
+The alternative changed the specification after diagnostic review. I checked it on the baseline sample to isolate some effects of sample differences. Treat it as exploratory and validate it with a fresh sample before using it to support managerial conclusions.
+
+[Measurement model assessment](https://hanamai111.github.io/m13-case31-measurement-model-assessment/) · [Structural model, outputs and code](https://github.com/hanamai111/m15-case31-sem-hypothesis-testing)

@@ -1,0 +1,113 @@
+---
+title: "From Product Views to Purchases"
+subtitle: "Diagnosing an e-commerce funnel with GA4 and BigQuery"
+author: Han Mai
+description: "A RevealJS briefing on same-session e-commerce funnel progression in Google's public GA4 sample."
+format:
+  revealjs:
+    theme: [default, ecommerce-slides.scss]
+    slide-number: c/t
+    transition: fade
+    controls: true
+    progress: true
+    hash: true
+    width: 1220
+    height: 720
+    title-slide-attributes:
+      data-background-color: "#edf5f4"
+---
+
+## Where should the team look first?
+
+An e-commerce manager wants to improve the buying journey before spending more to attract visitors.
+
+- Measure how often shoppers progress.
+- Locate the largest observed loss.
+- Select a focused investigation and test.
+
+::: {.notes}
+Use this as an example of how a team can choose where to investigate. The analysis is descriptive and does not diagnose the cause of abandonment.
+:::
+
+## What the data represent
+
+**Google Merchandise Store public GA4 sample**
+
+92 days from November 1, 2020 through January 31, 2021.
+
+Historical, obfuscated event exports analyzed in the BigQuery US Sandbox. The analytical audience is e-commerce marketing, performance and UX teams.
+
+[Google's public dataset documentation](https://developers.google.com/analytics/bigquery/web-ecommerce-demo-dataset){.source-note}
+
+## Follow each session in order
+
+**Product view → Cart → Checkout → Purchase**
+
+- Use the combined pseudonymous user and session ID.
+- Require a product view to enter and count each session once.
+- Choose the first qualifying event at each step, strictly after its predecessor.
+
+::: {.notes}
+Explain why separate event totals overcount progression. A tied timestamp cannot establish order, and the funnel can include different products within the same session.
+:::
+
+## 77,020 entrants. 2,778 completions.
+
+![](analysis/ecommerce/funnel.png){fig-alt="Ordered funnel counts are 77,020 views, 14,380 carts, 5,187 checkouts, and 2,778 purchases." width="85%"}
+
+[Source: public GA4 sample, executed BigQuery SQL and R aggregate checks.]{.source-note}
+
+## The largest loss comes before cart
+
+:::: {.columns}
+::: {.column width="54%"}
+[81.33%]{.metric}
+
+Product-view sessions without a qualifying cart.
+:::
+::: {.column width="46%"}
+[62,640]{.metric}
+
+Sessions between product view and cart.
+:::
+::::
+
+::: {.fragment}
+Review variant selection, availability messaging and cart-button visibility.
+:::
+
+## Device differences are small
+
+| Device | Product-view sessions | Ordered purchase | Completion |
+|---|---:|---:|---:|
+| Desktop | 44,819 | 1,567 | 3.50% |
+| Mobile | 30,501 | 1,150 | 3.77% |
+| Tablet | 1,700 | 61 | 3.59% |
+
+[Completion divides ordered purchases by eligible product-view sessions within each device.]{.source-note}
+
+## Verify the measurement
+
+- The raw data contain **5,692 purchase events**.
+- **4,848 sessions** recorded a valid purchase event.
+- **2,778 sessions** reached purchase through all four steps in order.
+
+**25,101** session-timestamp groups shared a timestamp across stage names. Validate event sequencing before interpreting subtle differences.
+
+## Investigate, then test
+
+1. Walk through instrumented journeys on desktop and mobile.
+2. Observe where users hesitate between selecting a variant and adding to cart.
+3. Test one change with visitor-level assignment. Measure ordered cart progression and monitor purchase completion as a guardrail.
+
+::: {.notes}
+Talk through why the largest observed drop is a starting point, then briefly show the report and actual theme source.
+:::
+
+## Reproduce the work
+
+[Read the HTML report](ecommerce-funnel.qmd) · [Codebook](analysis/ecommerce/codebook.csv)
+
+[GoogleSQL](analysis/ecommerce/ordered-funnel.sql) · [Aggregate data](analysis/ecommerce/results.csv) · [R checks](analysis/ecommerce/reproduce.R)
+
+[Presentation QMD](https://github.com/hanamai111/ibm-6500-m10-quarto-portfolio/blob/main/ecommerce-slides.qmd) · [SCSS theme](https://github.com/hanamai111/ibm-6500-m10-quarto-portfolio/blob/main/ecommerce-slides.scss) · [Back to portfolio](marketing-analytics.qmd)

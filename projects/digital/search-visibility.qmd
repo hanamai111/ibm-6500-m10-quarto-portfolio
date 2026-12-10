@@ -1,0 +1,47 @@
+---
+title: Search Visibility and Landing-Page Experience
+description: An independent public-page review and a prioritized search-to-consultation plan.
+---
+
+**Independent desk review · December 10, 2026**
+
+## Question
+
+Can a prospective patient move from a treatment-specific local search to a clear consultation step? I inspected public practice pages and their navigation and compared how their copy connects visitor intent to an action. This review extends my graduate work and uses my own page observations.
+
+::: {.table-responsive tabindex="0" role="region" aria-label="Dated public-page observations"}
+| Public source | What I observed | Design implication |
+|---|---|---|
+| [Hambleton Orthodontics](https://www.hambletonorthodontics.com/invisalign/) | The main heading states the treatment and Pasadena location. The opening explains removable trays and places a consultation link close to the treatment description. | Match service and city in the heading and put a next step near the initial answer. |
+| [Wu Orthodontics](https://www.wuorthodontics.com/) | The page exposes a menu toggle and repeated consultation links. It introduces the initial visit and offers both a phone and site route. | Check that a narrow-screen visitor can reach the same action without depending on a menu or the footer. |
+:::
+
+The review documents page content and exposed controls. It does not measure search rankings, timed mobile task success, traffic or response rates.
+
+## Keyword-to-page map
+
+::: {.table-responsive tabindex="0" role="region" aria-label="Keyword intent and recommended landing pages"}
+| Example search intent | Destination | Page promise | Primary action |
+|---|---|---|---|
+| “orthodontist near me” | Location overview | Service area, hours, directions and services | See first-visit details |
+| “clear aligners [city]” | Clear-aligner service page | Suitability, process, cost factors and alternatives | Request a consultation |
+| “braces for teens [city]” | Braces service page | Parent questions, treatment options and visit expectations | Request a consultation |
+| “what happens at orthodontic consultation” | First-visit guide | Steps, timing, forms and what to bring | Confirm contact method |
+:::
+
+## Proposed landing-page sequence
+
+**Service and location → suitability and options → consultation action → what to expect → cost and logistics FAQ → consultation action.**
+
+Add descriptive page titles and one clear main heading per service page. Link the treatment page and first-visit guide in both directions. On mobile, keep the primary action keyboard reachable, give it a visible label and ensure a menu or sticky element never covers form fields.
+
+| Priority | Change | Expected impact | Effort |
+|---|---|---|---|
+| 1 | Align heading, intro and CTA with treatment intent | High | Low |
+| 2 | Connect treatment pages to first-visit information | High | Low |
+| 3 | Test navigation and the appointment form on mobile | High | Medium |
+| 4 | Expand FAQs once real intake questions are available | Medium | Medium |
+
+Impact and effort are qualitative estimates. Confirm with mobile task tests, Search Console landing-page trends and verified consultation inquiries where measurement is authorized.
+
+[Back to Digital Marketing](../../digital-marketing.qmd)
