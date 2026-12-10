@@ -413,6 +413,13 @@
     "text": "Audit date December 10, 2026. I found no Google Analytics or Tag Manager installation in the original published portfolio and could not identify a matching portfolio GA4 stream in the Analytics accounts available during the audit. There is no verified traffic observation period or portfolio aggregate export. Users, sessions, engagement, acquisition and interactions remain unavailable. These fields should never be filled with zeros or values from another website.\nThe portfolio is intended for prospective employers and marketing teams. Its most useful engagement indicators will be which landing pages lead people to project work, which projects prompt further exploration, and whether people use the resume link."
   },
   {
+    "objectID": "website-traffic.html#google-search-visibility",
+    "href": "website-traffic.html#google-search-visibility",
+    "title": "Website Traffic Analytics",
+    "section": "Google Search visibility",
+    "text": "Google Search visibility\nSearch Console ownership for the portfolio URL prefix was verified on December 10, 2026. I submitted the sitemap and requested indexing for the homepage. URL Inspection showed that Googlebot could crawl the page and that indexing was allowed. The homepage was still unindexed at the time of the check. Search Console reported an initial sitemap processing error, although the published XML loaded in Chrome. Search performance was still processing, with no available clicks or impressions to report."
+  },
+  {
     "objectID": "website-traffic.html#measurement-and-quality-checks",
     "href": "website-traffic.html#measurement-and-quality-checks",
     "title": "Website Traffic Analytics",

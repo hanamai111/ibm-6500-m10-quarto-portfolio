@@ -9,6 +9,10 @@ description: Measurement coverage, event definitions and a reproducible traffic 
 
 The portfolio is intended for prospective employers and marketing teams. Its most useful engagement indicators will be which landing pages lead people to project work, which projects prompt further exploration, and whether people use the resume link.
 
+## Google Search visibility
+
+Search Console ownership for the portfolio URL prefix was verified on December 10, 2026. I submitted the [sitemap](sitemap.xml) and requested indexing for the homepage. URL Inspection showed that Googlebot could crawl the page and that indexing was allowed. The homepage was still unindexed at the time of the check. Search Console reported an initial sitemap processing error, although the published XML loaded in Chrome. Search performance was still processing, with no available clicks or impressions to report.
+
 ## Measurement and quality checks
 
 | Question | Indicator | Reporting rule |

@@ -8,4 +8,4 @@ Project interaction,project_open,Deliberate click on an internal project card,pr
 Resume page,resume_open,Deliberate click on an internal Resume link,link_position,Proposed and untested,A page view can include direct entries that did not click the link
 Resume PDF,file_download,Enhanced Measurement detects a supported download link,file_name / file_extension,Pending enhanced-measurement check,A click signals interest without proving download completion
 Outbound,click,Enhanced Measurement detects a link leaving the site,link_domain,Pending enhanced-measurement check,Exclude internal links and never forward contact information
-Search discovery,impressions and clicks,Search Console reports Google Search results,page / device / dates,Pending Search Console ownership check,Use clicks divided by impressions for search CTR
+Search discovery,impressions and clicks,Search Console reports Google Search results,page / device / dates,Ownership verified 2026-12-10. Search performance still processing,Use clicks divided by impressions for search CTR
