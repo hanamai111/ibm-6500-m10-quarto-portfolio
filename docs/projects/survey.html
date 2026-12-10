@@ -133,6 +133,15 @@ cookieconsent.run({
   document.head.append(script);
 })();
 </script>
+<script>
+window.addEventListener("load", () => {
+  // Replace the consent library's generic copy with this site's actual use.
+  const notice = document.querySelector(".cc-nb-text");
+  if (notice) {
+    notice.textContent = "With your consent, this portfolio uses Google Analytics to measure visits and engagement. You can decline or adjust tracking in Cookie Preferences.";
+  }
+}, { once: true });
+</script>
 
 
 <meta property="og:title" content="Survey Design and Customer Insights – Han Mai">

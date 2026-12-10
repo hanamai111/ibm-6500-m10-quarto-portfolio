@@ -1,6 +1,6 @@
 signal,event_or_metric,trigger_or_definition,parameters_or_dimensions,validation,interpretation
-Page reach,page_view,A page loads with the destination tag firing once,page_location / page_title,Portfolio stream configured; validate against processed GA4 reporting,Views are event occurrences
-Acquisition,session_start,GA4 starts a session,session source / medium / channel group,Portfolio stream configured; validate against processed GA4 reporting,Use session-scoped dimensions for session metrics
+Page reach,page_view,A page loads with the destination tag firing once,page_location / page_title,Realtime page_view received in one controlled test,Views are event occurrences
+Acquisition,session_start,GA4 starts a session,session source / medium / channel group,Realtime session_start received in one controlled test,Use session-scoped dimensions for session metrics
 Engagement,engaged sessions,GA4 marks a session engaged under property rules,engagement rate = engaged sessions / sessions,Portfolio stream configured; validate against processed GA4 reporting,Confirm the active property threshold and date range
 Landing page,landing page,First page in a session,landing page + query string,Portfolio stream configured; validate against processed GA4 reporting,Use portfolio paths; the page URL omits query strings and fragments
 Device,device category,GA4 categorizes observed device,desktop / mobile / tablet,Portfolio stream configured; validate against processed GA4 reporting,Compare session rates within each device

@@ -132,6 +132,15 @@ cookieconsent.run({
   document.head.append(script);
 })();
 </script>
+<script>
+window.addEventListener("load", () => {
+  // Replace the consent library's generic copy with this site's actual use.
+  const notice = document.querySelector(".cc-nb-text");
+  if (notice) {
+    notice.textContent = "With your consent, this portfolio uses Google Analytics to measure visits and engagement. You can decline or adjust tracking in Cookie Preferences.";
+  }
+}, { once: true });
+</script>
 
 
 <meta property="og:title" content="Website Traffic Analytics – Han Mai">
@@ -254,7 +263,7 @@ cookieconsent.run({
 
 <section id="observation-and-data-availability" class="level2">
 <h2 class="anchored" data-anchor-id="observation-and-data-availability">Observation and data availability</h2>
-<p><strong>Collection setup December 10, 2026.</strong> The portfolio has a dedicated GA4 web stream for this GitHub Pages address. The initial audit found no prior tag or matching stream, so earlier portfolio traffic is unavailable. Reported users, sessions, engagement and acquisition will depend on visitors opting in and on GA4 processing the data. No historical metrics are presented.</p>
+<p><strong>Collection setup December 10, 2026.</strong> The portfolio has a dedicated GA4 web stream for this GitHub Pages address. The initial audit found no prior tag or matching stream, so earlier portfolio traffic is unavailable. Reported users, sessions, engagement and acquisition will depend on visitors opting in and on GA4 processing the data. No historical metrics are presented. A single controlled Chrome visit on December 10 produced one <code>first_visit</code>, one <code>session_start</code>, and one <code>page_view</code> for this page in GA4 Realtime. This confirms collection and is excluded from interpretation as audience traffic.</p>
 <p>The portfolio is intended for prospective employers and marketing teams. Its most useful engagement indicators will be which landing pages lead people to project work, which projects prompt further exploration, and whether people use the resume link.</p>
 </section>
 <section id="google-search-visibility" class="level2">
@@ -314,7 +323,7 @@ cookieconsent.run({
 <h2 class="anchored" data-anchor-id="collection-and-reproducibility">Collection and reproducibility</h2>
 <ol type="1">
 <li>Use the dedicated portfolio web stream for this GitHub Pages URL. Confirm the rendered page uses a single destination tag.</li>
-<li>Validate one deliberate desktop and mobile test in Tag Assistant and GA4 Realtime or DebugView. Confirm page views, project links, Resume, outbound links and the PDF action. Record the tests separately and keep personal values out of analytics.</li>
+<li>Use the controlled Realtime visit as the initial page-view validation. Verify project links, Resume, outbound links and the PDF action separately before using those interactions in reports. Keep personal values out of analytics.</li>
 <li>Once data is available, capture the exact coverage dates and portfolio page filter. Export an authorized aggregate using one row per reporting scope. Do not sum segmented users to calculate the portfolio total.</li>
 <li>Supply a CSV with columns <code>start_date,end_date,users,new_users,sessions,engaged_sessions,views</code> to <a href="analysis/traffic/summarize.R">summarize.R</a>. Run <code>Rscript analysis/traffic/summarize.R authorized-aggregate.csv</code>. The script checks counts, dates and the engagement denominator. The repository stores no visitor-level data.</li>
 <li>Review after four to six weeks of valid collection. Investigate high-traffic pages with weak continuation before changing navigation. Small samples and internal testing limit comparisons.</li>
